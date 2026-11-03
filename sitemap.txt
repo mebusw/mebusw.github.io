@@ -1,3 +1,4 @@
+https://www.jackyshen.com/about-me/index.html
 https://www.jackyshen.com/2026/06/28/open-source-ai-native-harnessxp-framework-for-harness-legacy-enterprise-cross-repo/
 https://www.jackyshen.com/2026/06/26/cross-3-repo-legacy-coding-with-orchastrator-agents/
 https://www.jackyshen.com/2026/02/09/openspec-or-superpower-10x-Scrum-in-AI/
@@ -68,7 +69,6 @@ https://www.jackyshen.com/glossary/atdd.html
 https://www.jackyshen.com/glossary/acceptance.html
 https://www.jackyshen.com/glossary/versioncontrol.html
 https://www.jackyshen.com/2019/09/11/subway-map-of-agile-development-practices/
-https://www.jackyshen.com/about-me/index.html
 https://www.jackyshen.com/2021/02/06/scrum-master-is-like-gandalf/
 https://www.jackyshen.com/2019/12/23/Large-Scale-Frameworks-for-Agile/
 https://www.jackyshen.com/2022/01/01/effective-unit-testing/
