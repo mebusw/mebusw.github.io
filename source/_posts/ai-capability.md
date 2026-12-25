@@ -7,38 +7,38 @@ tags:
   - 工作流
   - 生产力
 categories:
-  - visualised-theory
-permalink: /visualised-theory/ai-capability/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/ai-capability/
 description: 提示、智能体、工作流、工厂——这四个词天天被混着用，却没人说清差在哪。这篇把四个层级放在同一条时间线上，看每一层加了什么、要你付出多少管理成本，以及"20 倍"这个数字是怎么来的。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>四个层级</h1>
 <p>"用 AI 效率提升 20 倍"——这句话到底指什么？把四个层级放在一条时间线上看。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## "20 倍"这句话从哪来
 
-![20 倍到底指什么](/media/visualised-theory/ai-capability/top.jpg)
+![20 倍到底指什么](/media/ai-human-in-the-loop/ai-capability/top.jpg)
 
 四个层级，都在**同一个语言模型**上叠加。看清每一层加了什么，你才知道自己该站在哪一层。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 同一条时间线上的四层
 
-![时间线上的四层](/media/visualised-theory/ai-capability/play.jpg)
+![时间线上的四层](/media/ai-human-in-the-loop/ai-capability/play.jpg)
 
 ### 第一层 · 对话（Chat）
 
@@ -83,11 +83,11 @@ description: 提示、智能体、工作流、工厂——这四个词天天被�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 为什么 · 怎么做 · 是什么
 
-![为什么 · 怎么做 · 是什么](/media/visualised-theory/ai-capability/about.jpg)
+![为什么 · 怎么做 · 是什么](/media/ai-human-in-the-loop/ai-capability/about.jpg)
 
 ### 大家都说智能体和工作流，却没人说清差在哪
 
@@ -108,7 +108,7 @@ ChatGPT 于 **2022 年 11 月**上线；智能体和工作流在 **2024 年 12 �
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 怎么用这个框架
 
@@ -118,7 +118,7 @@ ChatGPT 于 **2022 年 11 月**上线；智能体和工作流在 **2024 年 12 �
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>词混着用</dt>

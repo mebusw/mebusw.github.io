@@ -7,24 +7,24 @@ tags:
   - 成本管理
   - 上下文工程
 categories:
-  - visualised-theory
-permalink: /visualised-theory/ai-token-economy/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/ai-token-economy/
 description: AI 给了你超能力，也悄悄塞给你一份没签过的管理职责。这篇讲清楚 Token 账单怎么来的、注意力在什么时候开始退化，以及怎么用"分层模型 + 三根调节杆"把成本压回合理区间。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>AI 的 Token 经济</h1>
 <p>AI 给了你和你带的团队超能力，但同时也塞给你一份你从没签过的管理职责。这篇把这件事算清楚。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 先做个思想实验：一位奇怪的外部顾问
 
@@ -32,7 +32,7 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 履历上写得很漂亮：什么都知道、出活极快、从不推辞、随叫随到。但真正共事几天，你会发现这位顾问有三个致命毛病——**他从不反问、他不按天计费、而且他什么都不记得**。
 
-![一位有着奇怪特质的外部顾问](/media/visualised-theory/ai-token-economy/motivation.jpg)
+![一位有着奇怪特质的外部顾问](/media/ai-human-in-the-loop/ai-token-economy/motivation.jpg)
 
 把这三条对照到 LLM 上：
 
@@ -45,13 +45,13 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一个人被提权，一群人被升级
 
 如果你把 AI 当成一位能力很强的新同事，那你面对的其实是两道门。
 
-![从个人杠杆到组织升级](/media/visualised-theory/ai-token-economy/motivation_lead-one-upskill-many.jpg)
+![从个人杠杆到组织升级](/media/ai-human-in-the-loop/ai-token-economy/motivation_lead-one-upskill-many.jpg)
 
 **第一道门 · 个人**：用好 AI 的人，通过指挥"合成劳动力"，个人产出可以放大 5–20 倍。
 
@@ -61,13 +61,13 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## AI 的四个时代
 
 每一轮新技术，都会催生一门人类必须学会应对的新学科。
 
-![AI 的四个时代](/media/visualised-theory/ai-token-economy/motivation_the-four-eras-of-ai.jpg)
+![AI 的四个时代](/media/ai-human-in-the-loop/ai-token-economy/motivation_the-four-eras-of-ai.jpg)
 
 | 时期 | 主导形态 | 对应学科 |
 |---|---|---|
@@ -80,13 +80,13 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 那张看不见的发票
 
 真请一位外部顾问，3200 欧元的开支要走采购单、要走审批、会有张发票寄到你手上。
 
-![一张看不见的发票](/media/visualised-theory/ai-token-economy/motivation_the-invisible-invoice.jpg)
+![一张看不见的发票](/media/ai-human-in-the-loop/ai-token-economy/motivation_the-invisible-invoice.jpg)
 
 而 AI 不会给你发票。它只是在你发起的成千上万次微提示里，**悄无声息地累积出同样数额的成本**——每一次 +€0.80、+€1.20、+€0.60。等到月底账单出来时，数字已经和一张真实发票一样大，而你从头到尾没有做过一次审批。
 
@@ -94,13 +94,13 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每欧元的产出
 
 于是你开始为一份从没申请过的预算负责。
 
-![每欧元的产出](/media/visualised-theory/ai-token-economy/motivation_outcome-per-euro.jpg)
+![每欧元的产出](/media/ai-human-in-the-loop/ai-token-economy/motivation_outcome-per-euro.jpg)
 
 判断标准不该是"哪个模型最强"，而是**"每欧元买到多少有效产出"**。
 
@@ -113,23 +113,23 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 什么是 Token
 
 账单的基本单位是 token——模型处理文本时切分的最小片段。
 
-![什么是 Token](/media/visualised-theory/ai-token-economy/what-is-a-token.jpg)
+![什么是 Token](/media/ai-human-in-the-loop/ai-token-economy/what-is-a-token.jpg)
 
 关键在于计费口径：**你为每一轮"被处理的 token"付费，而不是为"窗口容量"付费**。这句话是后面所有优化的地基——它意味着，即使你只提了一个小问题，只要背景里塞着十万字的历史，每一轮都在为那十万字重复付费。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一次真实对话的上下文拆解
 
-![真实上下文拆解](/media/visualised-theory/ai-token-economy/what-is-a-token_live-context-breakdown.jpg)
+![真实上下文拆解](/media/ai-human-in-the-loop/ai-token-economy/what-is-a-token_live-context-breakdown.jpg)
 
 拆开一次典型的智能体会话，输入侧大致是这几块：
 
@@ -142,11 +142,11 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 藏在暗处的计价器
 
-![藏在暗处的计价器](/media/visualised-theory/ai-token-economy/what-is-a-token_cli-vs-web-tool-obscurity.jpg)
+![藏在暗处的计价器](/media/ai-human-in-the-loop/ai-token-economy/what-is-a-token_cli-vs-web-tool-obscurity.jpg)
 
 为什么用起来完全没有账单感？这是一套有意设计的产品手法：
 
@@ -157,11 +157,11 @@ description: AI 给了你超能力，也悄悄塞给你一份没签过的管理�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 上下文就是模型的注意力
 
-![上下文就是模型的注意力](/media/visualised-theory/ai-token-economy/managing-context.jpg)
+![上下文就是模型的注意力](/media/ai-human-in-the-loop/ai-token-economy/managing-context.jpg)
 
 上下文窗口不是"硬盘"，它是模型的**注意力**。
 
@@ -174,11 +174,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 中间的丢失
 
-![中间的丢失](/media/visualised-theory/ai-token-economy/managing-context_the-lost-middle.jpg)
+![中间的丢失](/media/ai-human-in-the-loop/ai-token-economy/managing-context_the-lost-middle.jpg)
 
 模型对上下文**开头和结尾**注意力最集中，中间则糊成一条"注意力谷地"。
 
@@ -196,11 +196,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 容量计与三根调节杆
 
-![容量计与调节杆](/media/visualised-theory/ai-token-economy/managing-context_the-fullness-gauge-and-levers.jpg)
+![容量计与调节杆](/media/ai-human-in-the-loop/ai-token-economy/managing-context_the-fullness-gauge-and-levers.jpg)
 
 超过一半，模型就开始"丢掉主线"（losing the plot）：
 
@@ -218,11 +218,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 智能体循环的成本
 
-![智能体循环的成本](/media/visualised-theory/ai-token-economy/cost-of-agentic-ai.jpg)
+![智能体循环的成本](/media/ai-human-in-the-loop/ai-token-economy/cost-of-agentic-ai.jpg)
 
 这是最容易被低估的一块。看一个真实的小 bug 修复：
 
@@ -240,11 +240,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 复利式成本曲线
 
-![复利式成本曲线](/media/visualised-theory/ai-token-economy/cost-of-agentic-ai_the-compounding-cost-curve.jpg)
+![复利式成本曲线](/media/ai-human-in-the-loop/ai-token-economy/cost-of-agentic-ai_the-compounding-cost-curve.jpg)
 
 同一个 bug 修复，换个模型价格就差出一整个数量级：
 
@@ -260,11 +260,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 模型分层
 
-![模型分层](/media/visualised-theory/ai-token-economy/model-tiers.jpg)
+![模型分层](/media/ai-human-in-the-loop/ai-token-economy/model-tiers.jpg)
 
 一条工作流，配多个模型。按阶段路由到**性价比最合适**的那个：
 
@@ -287,11 +287,11 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 工具与建议
 
-![工具与建议](/media/visualised-theory/ai-token-economy/tools-and-tips.jpg)
+![工具与建议](/media/ai-human-in-the-loop/ai-token-economy/tools-and-tips.jpg)
 
 把上面这些收敛成一张可执行的清单：
 
@@ -304,7 +304,7 @@ token 不断累积进窗口；窗口越满，注意力的质量越差，关键�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一句话收尾
 
@@ -314,7 +314,7 @@ AI 的成本不会因为用得多而变贵，只会因为**用得笨**而变贵�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>顾问这个比喻</dt>

@@ -125,5 +125,5 @@ theme_config:
     Archives: /archives
     About: /about-me
     Glossary: /glossary
-    可视化理论: /visualised-theory/
+    AI 人在回路: /ai-human-in-the-loop/
   rss: /atom.xml

@@ -7,36 +7,36 @@ tags:
   - 现金流
   - 业务增长
 categories:
-  - visualised-theory
-permalink: /visualised-theory/never-too-early-sales/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/never-too-early-sales/
 description: 收入总是比制造它的成本晚好几个月才到，等你觉得需要钱的时候其实已经太晚。这篇讲清销售管道为什么需要时间才跑得起来、现金到底哪个月归零，以及不用等钱到手、这周就能动手的四个步骤。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>为什么启动销售永远不嫌早</h1>
 <p>收入总是比制造它的成本晚好几个月才到。等你觉得需要钱的时候，其实已经太晚——这篇把销售的账算给你看。</p>
 
-![标题页：空着的管道，只有一张线索卡，付款通道还空着](/media/visualised-theory/never-too-early-sales/top.jpg)
+![标题页：空着的管道，只有一张线索卡，付款通道还空着](/media/ai-human-in-the-loop/never-too-early-sales/top.jpg)
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一块看板就决定你能活多久
 
 先把自己想象成创始人，站在一堵贴满便利贴的墙前面：一列一个月，黄色是手上的现金，红色是支出，绿色是收入。
 
-![现金流水线的四个通道，最后一个是付款](/media/visualised-theory/never-too-early-sales/why-watching-cashflow-is-mission-critical.jpg)
+![现金流水线的四个通道，最后一个是付款](/media/ai-human-in-the-loop/never-too-early-sales/why-watching-cashflow-is-mission-critical.jpg)
 
 读完这面墙，结论只有一句：**决定公司能活多久的，不是最后赚了多少，而是钱什么时候到账。**
 
-![从一月到四月的现金流看板，第四个月收入一百万，但三月已经资不抵债](/media/visualised-theory/never-too-early-sales/why-watching-cashflow-is-mission-critical_watch-your-cashflow.jpg)
+![从一月到四月的现金流看板，第四个月收入一百万，但三月已经资不抵债](/media/ai-human-in-the-loop/never-too-early-sales/why-watching-cashflow-is-mission-critical_watch-your-cashflow.jpg)
 
 | 月份 | 期初现金 | 成本 | 收入 | 结余 |
 |---|---|---|---|---|
@@ -55,13 +55,13 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 同一笔钱，早一个月到，公司就活了
 
 把上张表里的收入往前挪一个月，其他什么都不改。
 
-![收入提前一个月到账，第四个月的钱挪到了三月](/media/visualised-theory/never-too-early-sales/how-to-start-doing-sales_watch-your-cashflow-revenue-pulled-in.jpg)
+![收入提前一个月到账，第四个月的钱挪到了三月](/media/ai-human-in-the-loop/never-too-early-sales/how-to-start-doing-sales_watch-your-cashflow-revenue-pulled-in.jpg)
 
 1 月结余 €50,000，2 月归零，3 月成本 −€50,000 落下的同时 €1,000,000 到账，结余 €950,000；4 月那一格写着"本来在这里"。
 
@@ -73,17 +73,17 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 销售不只是卖东西
 
 你可能觉得销售是"等缺钱了再说"的事。如果真是这样，你就把销售大部分的价值留在了桌面上——**因为钱是销售给你的最后一样东西，不是第一样。**
 
-![销售的三份回报：洞察、信任、流程](/media/visualised-theory/never-too-early-sales/why-sales-is-more-than-just-selling.jpg)
+![销售的三份回报：洞察、信任、流程](/media/ai-human-in-the-loop/never-too-early-sales/why-sales-is-more-than-just-selling.jpg)
 
 提前开始卖，会拿到三份回报，而且**三份都早于收入到达**。
 
-![市场洞察 + 内部洞察 = 信任，三份回报与投资人权重](/media/visualised-theory/never-too-early-sales/why-sales-is-more-than-just-selling_sales-is-more-than-selling.jpg)
+![市场洞察 + 内部洞察 = 信任，三份回报与投资人权重](/media/ai-human-in-the-loop/never-too-early-sales/why-sales-is-more-than-just-selling_sales-is-more-than-selling.jpg)
 
 **01 · 市场洞察。** 每次和客户对话，都是一次你不用花钱的市场调研。它告诉你时间该往哪儿投、哪个假设该扔掉、该去攒什么样的关系网。要拿到具体的东西，就得问具体的事：上次遇到这个问题是什么时候？——上个月，我们为它搭进去两天。
 
@@ -97,15 +97,15 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 销售管道的三个数字
 
 管道不是一条线，是几个格子。每个销售过程都能拆成三列：**线索 → 商机 → 成交**。
 
-![三条通道依次变窄：线索、商机、成交](/media/visualised-theory/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time.jpg)
+![三条通道依次变窄：线索、商机、成交](/media/ai-human-in-the-loop/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time.jpg)
 
-![三列管道里的六张牙科诊所卡片，以及转化率 3 比 1](/media/visualised-theory/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_what-is-a-sales-pipeline.jpg)
+![三列管道里的六张牙科诊所卡片，以及转化率 3 比 1](/media/ai-human-in-the-loop/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_what-is-a-sales-pipeline.jpg)
 
 三件事要分开看：
 
@@ -119,13 +119,13 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 把数字算到底：27 比 1，9.5 个月
 
 用一组具体数字走一遍。
 
-![27 个线索换来 1 个成交，跨越 9.5 个月](/media/visualised-theory/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_pipeline-by-the-numbers.jpg)
+![27 个线索换来 1 个成交，跨越 9.5 个月](/media/ai-human-in-the-loop/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_pipeline-by-the-numbers.jpg)
 
 | 阶段 | 数量 | 耗时 | 阶段转化 |
 |---|---|---|---|
@@ -143,13 +143,13 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 为什么管道需要时间才跑得起来
 
 管道是要被建、被量、被调的，这活儿天然以月计。更麻烦的是，第一天你几乎是空的。
 
-![第一天：准备不足、市场未知、指标未知](/media/visualised-theory/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_why-it-takes-time-to-ramp-up.jpg)
+![第一天：准备不足、市场未知、指标未知](/media/ai-human-in-the-loop/never-too-early-sales/why-building-an-effective-sales-pipeline-takes-time_why-it-takes-time-to-ramp-up.jpg)
 
 **① 准备 —— 什么都还没写。** 见客户之前要有销售材料、定价、报价、商业模式；谈的时候要有 demo（产品演示）、会议幻灯片、方案；签的时候要有合同、合规、法务。第一天，这些一样都不存在。
 
@@ -161,15 +161,15 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 销售的四个阶段，钱只会越推越靠右
 
 把一次销售拆开看，你会发现"成交"离钱还很远。
 
-![线索填满第一格，少数几个往前走](/media/visualised-theory/never-too-early-sales/how-to-start-doing-sales.jpg)
+![线索填满第一格，少数几个往前走](/media/ai-human-in-the-loop/never-too-early-sales/how-to-start-doing-sales.jpg)
 
-![线索、商机、成交、售后四段流水线，现金在最后](/media/visualised-theory/never-too-early-sales/how-to-start-doing-sales_stages-of-sale.jpg)
+![线索、商机、成交、售后四段流水线，现金在最后](/media/ai-human-in-the-loop/never-too-early-sales/how-to-start-doing-sales_stages-of-sale.jpg)
 
 **线索 · 第 1 步 · 获客。** 做调研，维护一份潜在客户名单——要的是**名字**，不是感觉。这周就把名单建起来，之后每周维护。
 
@@ -185,13 +185,13 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 从一个名字到一份合同：一张看板就够
 
 管道不用复杂的工具。每个潜在客户一张卡片，每个阶段一列，**一个电子表格就够了**。
 
-![周一上午的在途管道看板，五列十一个单子共十六万八千欧元](/media/visualised-theory/never-too-early-sales/how-to-start-doing-sales_pipeline-tools-in-practice.jpg)
+![周一上午的在途管道看板，五列十一个单子共十六万八千欧元](/media/ai-human-in-the-loop/never-too-early-sales/how-to-start-doing-sales_pipeline-tools-in-practice.jpg)
 
 | 阶段 | 单数 | 金额 | 明细 |
 |---|---|---|---|
@@ -207,13 +207,13 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 市场是入口，销售是加工
 
 线索有两个来源：你主动去拿，或者它自己走进来。**市场营销负责的是第二条路。**
 
-![营销把大量流量灌进管道的第一个格子](/media/visualised-theory/never-too-early-sales/how-to-start-doing-sales_how-marketing-feeds-the-pipeline.jpg)
+![营销把大量流量灌进管道的第一个格子](/media/ai-human-in-the-loop/never-too-early-sales/how-to-start-doing-sales_how-marketing-feeds-the-pipeline.jpg)
 
 市场能一次性对很多人说话，于是客户会自己进入某个**定义好的阶段**——填写了表单、在线下单、预约了 demo。而销售要做的，是处理落在这里的东西。
 
@@ -221,17 +221,17 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 收尾：别等到缺钱才启动
 
 回到最初那个问题：什么时候开始卖？
 
-![管道跑满之后，收入才会落进付款通道](/media/visualised-theory/never-too-early-sales/start-before-you-need-the-money.jpg)
+![管道跑满之后，收入才会落进付款通道](/media/ai-human-in-the-loop/never-too-early-sales/start-before-you-need-the-money.jpg)
 
 答案藏在这张按季度铺开的看板上。
 
-![从 Q1 到 Q4 的季度现金流看板，箭头指向 Q1](/media/visualised-theory/never-too-early-sales/start-before-you-need-the-money_watch-your-cashflow-start-when.jpg)
+![从 Q1 到 Q4 的季度现金流看板，箭头指向 Q1](/media/ai-human-in-the-loop/never-too-early-sales/start-before-you-need-the-money_watch-your-cashflow-start-when.jpg)
 
 | 季度 | 期初现金 | 成本 | 收入 | 结余 |
 |---|---|---|---|---|
@@ -255,7 +255,7 @@ description: 收入总是比制造它的成本晚好几个月才到，等你觉�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>成本先于客户</dt>

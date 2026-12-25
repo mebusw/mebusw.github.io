@@ -7,28 +7,28 @@ tags:
   - Claude Code
   - 入门教程
 categories:
-  - visualised-theory
-permalink: /visualised-theory/setup-ai-agent-and-starter-folder/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/setup-ai-agent-and-starter-folder/
 description: 从没打开过终端？这篇带你在 20 分钟内装好命令行 AI 智能体、在起始目录里启动它、登录，并跑通你的第一个技能。四个步骤，每一步都有"做到什么样子算成功"的对照。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>上手：装好你的 AI 智能体</h1>
 <p>从没打开过终端？读完这一页，你已经在终端里跑通了自己的第一个技能。全程约 20 分钟。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 四个步骤，一张清单
 
-![上手：装好你的 AI 智能体](/media/visualised-theory/setup-ai-agent-and-starter-folder/top.jpg)
+![上手：装好你的 AI 智能体](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/top.jpg)
 
 先勾掉你已经有的部分，右边那张卡会告诉你从哪儿开始：
 
@@ -38,11 +38,11 @@ description: 从没打开过终端？这篇带你在 20 分钟内装好命令行
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第一步 · 打开你的终端
 
-![打开你的终端](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-terminal_open-your-terminal.jpg)
+![打开你的终端](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-terminal_open-your-terminal.jpg)
 
 **打开它、看一眼、完事。** 看到一个空窗口里有个光标在闪，就说明成功了。
 
@@ -56,11 +56,11 @@ description: 从没打开过终端？这篇带你在 20 分钟内装好命令行
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你看到的是什么
 
-![你看到的是什么](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-terminal_what-youre-looking-at.jpg)
+![你看到的是什么](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-terminal_what-youre-looking-at.jpg)
 
 五个部分，仅此而已。**四处张望、随手关掉窗口，都不会弄坏任何东西。**
 
@@ -69,11 +69,11 @@ description: 从没打开过终端？这篇带你在 20 分钟内装好命令行
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第二步 · 安装你的 AI 智能体
 
-![安装你的 AI 智能体](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-ai-agent_install-your-ai-agent.jpg)
+![安装你的 AI 智能体](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-ai-agent_install-your-ai-agent.jpg)
 
 打开第一步的终端，粘贴这一行，按回车：
 
@@ -97,11 +97,11 @@ claude --version
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第三步 · 准备你的目录
 
-![准备你的目录](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-folder_download-and-unzip-the-starter-folder.jpg)
+![准备你的目录](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-folder_download-and-unzip-the-starter-folder.jpg)
 
 智能体需要一个**能干活的地方**。起始压缩包里已经准备好了：
 
@@ -121,11 +121,11 @@ hancrafted-workshop-starter/
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第三步（续）· 在这个目录里启动智能体
 
-![在这个目录里启动智能体](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-folder_start-the-agent-inside-that-folder.jpg)
+![在这个目录里启动智能体](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-folder_start-the-agent-inside-that-folder.jpg)
 
 **1 · 在文件夹里打开终端**
 
@@ -149,11 +149,11 @@ claude
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第三步（续）· 登录
 
-![登录](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-folder_log-in.jpg)
+![登录](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-folder_log-in.jpg)
 
 智能体启动时会让你登录，**只需要做一次**。
 
@@ -174,11 +174,11 @@ claude
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 第四步 · 跑通你的第一个技能
 
-![跑通你的第一个技能](/media/visualised-theory/setup-ai-agent-and-starter-folder/your-first-skill_run-your-first-skill.jpg)
+![跑通你的第一个技能](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-first-skill_run-your-first-skill.jpg)
 
 在智能体里输入这一行，按回车：
 
@@ -198,11 +198,11 @@ claude
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 加餐 · 自己搭那条链
 
-![自己搭那条链](/media/visualised-theory/setup-ai-agent-and-starter-folder/the-technical-route_set-up-the-matt-pocock-skills-yourself.jpg)
+![自己搭那条链](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/the-technical-route_set-up-the-matt-pocock-skills-yourself.jpg)
 
 不想用起始压缩包，也行。在你自己的空文件夹里，五行搞定：
 
@@ -220,7 +220,7 @@ npx skills@latest add mattpocock/skills
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 收尾
 
@@ -234,7 +234,7 @@ npx skills@latest add mattpocock/skills
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>为什么要设这道关口</dt>

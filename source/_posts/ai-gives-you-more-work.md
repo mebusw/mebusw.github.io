@@ -7,28 +7,28 @@ tags:
   - 智能体
   - 组织变革
 categories:
-  - visualised-theory
-permalink: /visualised-theory/ai-gives-you-more-work/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/ai-gives-you-more-work/
 description: 每一次技术革命都只发一张牌：机器接管可预测的活，人往上一层。工作没有变少，是变了。AI 第一次参与了思考，所以这一步特别大。这篇讲清楚那张牌是什么，以及你今天就能练的四种管理动作。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>AI 会减少你的工作吗？</h1>
 <p>它接管了执行，把管理交给了你——而这正是一个人能接下复杂得多的工作的原因。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 从执行到管理
 
-![从执行到管理](/media/visualised-theory/ai-gives-you-more-work/from-execution-to-management.jpg)
+![从执行到管理](/media/ai-human-in-the-loop/ai-gives-you-more-work/from-execution-to-management.jpg)
 
 **工作没有变少。它变了，而你往上走了一层。**
 
@@ -42,11 +42,11 @@ description: 每一次技术革命都只发一张牌：机器接管可预测的�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每一轮革命，只发一张牌
 
-![每一轮革命，只发一张牌](/media/visualised-theory/ai-gives-you-more-work/from-execution-to-management_every-revolution-one-card.jpg)
+![每一轮革命，只发一张牌](/media/ai-human-in-the-loop/ai-gives-you-more-work/from-execution-to-management_every-revolution-one-card.jpg)
 
 | 时代 | 机器拿走了 | 人往上走成 |
 |---|---|---|
@@ -66,11 +66,11 @@ description: 每一次技术革命都只发一张牌：机器接管可预测的�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 更便宜不等于更少活
 
-![更便宜不等于更少活](/media/visualised-theory/ai-gives-you-more-work/from-execution-to-management_every-revolution-one-card.jpg)
+![更便宜不等于更少活](/media/ai-human-in-the-loop/ai-gives-you-more-work/from-execution-to-management_every-revolution-one-card.jpg)
 
 这里有一个反复出现的规律：
 
@@ -81,11 +81,11 @@ description: 每一次技术革命都只发一张牌：机器接管可预测的�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你被提拔了
 
-![你被提拔了](/media/visualised-theory/ai-gives-you-more-work/from-execution-to-management_you-were-promoted.jpg)
+![你被提拔了](/media/ai-human-in-the-loop/ai-gives-you-more-work/from-execution-to-management_you-were-promoted.jpg)
 
 AI 把你从"做这件事"挪到了"照管这件事"。
 
@@ -106,11 +106,11 @@ AI 把你从"做这件事"挪到了"照管这件事"。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 今天就能在工作中练
 
-![今天就在工作中练](/media/visualised-theory/ai-gives-you-more-work/from-execution-to-management_practise-it-today-at-work.jpg)
+![今天就在工作中练](/media/ai-human-in-the-loop/ai-gives-you-more-work/from-execution-to-management_practise-it-today-at-work.jpg)
 
 **你跟同事用的那套技能，就是你跟 AI 用的那套技能。** 所以今天就能练。
 
@@ -128,7 +128,7 @@ AI 把你从"做这件事"挪到了"照管这件事"。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 但收益是有条件的
 
@@ -146,7 +146,7 @@ AI 把你从"做这件事"挪到了"照管这件事"。
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>更便宜不等于更少活</dt>

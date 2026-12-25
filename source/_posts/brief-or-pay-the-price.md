@@ -7,24 +7,24 @@ tags:
   - 委派
   - 智能体
 categories:
-  - visualised-theory
-permalink: /visualised-theory/brief-or-pay-the-price/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/brief-or-pay-the-price/
 description: 把 AI 当成一个会失忆的天才外部顾问来看，五个特质会持续让你付钱：结果不稳定、不知疲倦、知识面广但不懂你、自信地填空白、每个字都计费。这篇给出 PRICE、BRIEF、BRACE、DRIVE 四组可操作的对策。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>先给任务书，还是先付代价</h1>
 <p>五个特质在持续让你付钱。看清它们，然后要么给一份合格的任务书，要么认账。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一个会失忆的天才顾问
 
@@ -32,17 +32,17 @@ description: 把 AI 当成一个会失忆的天才外部顾问来看，五个特
 
 代价是：**他有五个特质，每一个都在持续消耗你的钱。**
 
-![一位会失忆的天才顾问](/media/visualised-theory/brief-or-pay-the-price/top.jpg)
+![一位会失忆的天才顾问](/media/ai-human-in-the-loop/brief-or-pay-the-price/top.jpg)
 
 下面每个特质都拿一位**真人外部顾问**做对照，你会看到两条路径在同一张牌上分道扬镳。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## PRICE：五个让你付钱的特质
 
-![PRICE 五个特质](/media/visualised-theory/brief-or-pay-the-price/play.jpg)
+![PRICE 五个特质](/media/ai-human-in-the-loop/brief-or-pay-the-price/play.jpg)
 
 ### P · 结果不稳定（Probabilistic）
 
@@ -87,13 +87,13 @@ AI 对读和写的每个字都收费。所以你多发一条消息，就意味�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## BRIEF：五个动作，把一个智能体带起来
 
 既然代价看得见了，就得给出对策。BRIEF 是**给单个智能体做任务书**的五个动作——每一个都在针对性地抵消上面某个特质。
 
-![BRIEF 五个动作](/media/visualised-theory/brief-or-pay-the-price/about.jpg)
+![BRIEF 五个动作](/media/ai-human-in-the-loop/brief-or-pay-the-price/about.jpg)
 
 | 动作 | 含义 | 抵消掉哪个特质 |
 |---|---|---|
@@ -107,7 +107,7 @@ AI 对读和写的每个字都收费。所以你多发一条消息，就意味�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## BRACE：五条原则，撑起一条流水线
 
@@ -125,7 +125,7 @@ BRIEF 管的是**一次任务**。当活儿要分给一整支智能体队伍时�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## DRIVE：五个阶段
 
@@ -141,7 +141,7 @@ BRACE 原则落在具体阶段上，就是这条流水线：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 收尾
 
@@ -160,7 +160,7 @@ BRACE 原则落在具体阶段上，就是这条流水线：
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>为什么 AI 需要一份任务书</dt>

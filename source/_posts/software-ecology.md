@@ -7,38 +7,38 @@ tags:
   - 组织设计
   - 效能
 categories:
-  - visualised-theory
-permalink: /visualised-theory/software-ecology/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/software-ecology/
 description: 公司是一个由人、角色和工具、用交接连起来的生态系统。加速其中一环，压力就会传导到其它环，直到客户。这篇用一条可运行的"工厂"说明：AI 提升的是效率，不是效果。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>软件生态</h1>
 <p>AI 把压力推到了你团队的哪一环？跑一遍你自己的工厂，看看答案。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 客户真正想要的，AI 版
 
-![AI 把压力推到了你团队的哪一环](/media/visualised-theory/software-ecology/top.jpg)
+![AI 把压力推到了你团队的哪一环](/media/ai-human-in-the-loop/software-ecology/top.jpg)
 
 一个可运行的工厂：设置你的模型、机械机制、显示方式，然后看压力落在哪。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 公司是一个生态系统
 
-![公司是一个生态系统](/media/visualised-theory/software-ecology/play.jpg)
+![公司是一个生态系统](/media/ai-human-in-the-loop/software-ecology/play.jpg)
 
 公司不是一棵部门树，而是一个**由人、角色和工具组成、靠交接连起来的生态系统**。
 
@@ -54,11 +54,11 @@ description: 公司是一个由人、角色和工具、用交接连起来的生�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 两个场景，两种结局
 
-![两个场景，两种结局](/media/visualised-theory/software-ecology/play.jpg)
+![两个场景，两种结局](/media/ai-human-in-the-loop/software-ecology/play.jpg)
 
 ### 场景一：带 AI 加速的 Bug 螺旋
 
@@ -72,11 +72,11 @@ AI 加速了一个工位，**bug 又绕回了原来的位置**。产出上去了
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每个工位上有两个旋钮
 
-![每个工位上有两个旋钮](/media/visualised-theory/software-ecology/about.jpg)
+![每个工位上有两个旋钮](/media/ai-human-in-the-loop/software-ecology/about.jpg)
 
 点开任何一个工位（比如 **Analysis：把 brief 变成规格**），你会看到：
 
@@ -95,7 +95,7 @@ AI 加速了一个工位，**bug 又绕回了原来的位置**。产出上去了
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 三条方法
 
@@ -121,7 +121,7 @@ Bender 给的工具是：**看邻居、看容量、看反馈回路、看瓶颈�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>这个模型是什么</dt>

@@ -7,38 +7,38 @@ tags:
   - 工作流
   - 组织设计
 categories:
-  - visualised-theory
-permalink: /visualised-theory/what-agentic-workflows-require/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/what-agentic-workflows-require/
 description: 智能体是什么、智能体工作流是什么、每个任务该让人走多远、每个人需要哪三种能力，以及组织必须先提供什么。这篇从一场派对的失败出发，推导出一整套可落地的设计原则。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>智能体工作流对人和组织的要求</h1>
 <p>每个人都交付了，加起来却什么都不是。这篇从一次失败出发，推导出人和组织各自要准备什么。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每个人都交付了，加起来却什么都不是
 
-![每个人都交付了，加起来却什么都不是](/media/visualised-theory/what-agentic-workflows-require/top.jpg)
+![每个人都交付了，加起来却什么都不是](/media/ai-human-in-the-loop/what-agentic-workflows-require/top.jpg)
 
 先看一场派对的翻车现场，再回头看智能体工作流对人和组织意味着什么。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 思想实验：你是唯一的那一环
 
-![你是唯一的那一环](/media/visualised-theory/what-agentic-workflows-require/a-thought-experiment.jpg)
+![你是唯一的那一环](/media/ai-human-in-the-loop/what-agentic-workflows-require/a-thought-experiment.jpg)
 
 你为一场派对雇了四位很优秀的外部顾问：**场地勘察、餐饮、交通、流程**。
 
@@ -48,11 +48,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 四种失败
 
-![四种失败](/media/visualised-theory/what-agentic-workflows-require/a-thought-experiment_the-thought-experiment.jpg)
+![四种失败](/media/ai-human-in-the-loop/what-agentic-workflows-require/a-thought-experiment_the-thought-experiment.jpg)
 
 四位顾问**每个人都精确完成了任务书上要求的**，但没有一样凑得起来：
 
@@ -64,11 +64,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 换成智能体，同样的失败
 
-![换成智能体，同样的失败](/media/visualised-theory/what-agentic-workflows-require/a-thought-experiment_now-with-agents.jpg)
+![换成智能体，同样的失败](/media/ai-human-in-the-loop/what-agentic-workflows-require/a-thought-experiment_now-with-agents.jpg)
 
 把同样四份任务书交给四个智能体，**同样的四种失败会在 2 分钟内到齐，而不是 2 周**。
 
@@ -84,11 +84,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 两个要站稳的词
 
-![两个要站稳的词](/media/visualised-theory/what-agentic-workflows-require/what-an-agentic-workflow-is_what-an-agent-is.jpg)
+![两个要站稳的词](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-an-agentic-workflow-is_what-an-agent-is.jpg)
 
 ### 智能体（Agent）
 
@@ -98,11 +98,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 智能体工作流
 
-![智能体工作流](/media/visualised-theory/what-agentic-workflows-require/what-an-agentic-workflow-is_what-an-agentic-workflow-is-slide.jpg)
+![智能体工作流](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-an-agentic-workflow-is_what-an-agentic-workflow-is-slide.jpg)
 
 > **智能体工作流是一个结构化的过程：智能体在其中做决策、采取行动、协调任务，人工介入降到最少。你设计路径，智能体在里面循环推进，直到它认为做完了。**
 
@@ -117,11 +117,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你能走多远，是每个任务自己选的
 
-![你能走多远](/media/visualised-theory/what-agentic-workflows-require/how-far-you-step-out_in-on-or-out-of-the-loop.jpg)
+![你能走多远](/media/ai-human-in-the-loop/what-agentic-workflows-require/how-far-you-step-out_in-on-or-out-of-the-loop.jpg)
 
 **同一条工作流，对三个不同的任务，可以有三种人工介入强度。**
 
@@ -133,11 +133,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 信任决定你能走多远
 
-![信任决定你能走多远](/media/visualised-theory/what-agentic-workflows-require/how-far-you-step-out_reviewability-sets-the-distance.jpg)
+![信任决定你能走多远](/media/ai-human-in-the-loop/what-agentic-workflows-require/how-far-you-step-out_reviewability-sets-the-distance.jpg)
 
 > **一个任务能走多远，取决于它挣来的信任是否覆盖它需要的信任。而"检查"就是挣信任的手段。**
 
@@ -162,11 +162,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每个人需要的三种能力
 
-![每个人需要的三种能力](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-each-person_plan-back-from-the-goal.jpg)
+![每个人需要的三种能力](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-each-person_plan-back-from-the-goal.jpg)
 
 ### 从目标倒推
 
@@ -180,11 +180,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 在接缝处定契约
 
-![在接缝处定契约](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-each-person_contracts-at-the-seams.jpg)
+![在接缝处定契约](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-each-person_contracts-at-the-seams.jpg)
 
 > **按契约设计**：协作建立在契约之上——契约写明双方的义务和收益。**约定一个任务收到什么、交出什么，而不是它内部怎么做。**
 
@@ -197,11 +197,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 复核结果
 
-![复核结果](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-each-person_reviewing-the-result.jpg)
+![复核结果](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-each-person_reviewing-the-result.jpg)
 
 > **验证（verification）** 检查结果是否符合它的**契约**；**确认（validation）** 检查结果是否符合**目标**。**第二道检查，才是人的部分。**
 
@@ -220,11 +220,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 组织结构陷阱
 
-![组织结构陷阱](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-the-organisation_the-org-chart-trap.jpg)
+![组织结构陷阱](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_the-org-chart-trap.jpg)
 
 > **康威定律**：人们设计出来的东西，会复制"谁跟谁说话"的结构。**而人们为自己画的工作流，本身就是一种设计。**
 
@@ -245,11 +245,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 从目标重新设计
 
-![从目标重新设计](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-the-organisation_designed-ai-first.jpg)
+![从目标重新设计](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_designed-ai-first.jpg)
 
 **之前**：委员会的草案，16 步。
 **之后**：从目标重画，5 份任务书，**每一根箭头上都有一份契约**。
@@ -264,11 +264,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你要在团队里找什么
 
-![你要在团队里找什么](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-the-organisation_what-to-look-for-in-your-team.jpg)
+![你要在团队里找什么](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_what-to-look-for-in-your-team.jpg)
 
 **在每个人身上：**
 
@@ -285,11 +285,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 从一篇文章到一套测验题
 
-![从一篇文章到一套测验题](/media/visualised-theory/what-agentic-workflows-require/what-it-requires-of-the-organisation_from-article-to-quiz.jpg)
+![从一篇文章到一套测验题](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_from-article-to-quiz.jpg)
 
 **一条完整的智能体工作流，可以把任意一篇知识文章、一个 PDF 或一个 URL，变成一套测验题。**
 
@@ -304,7 +304,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>四个失败的共同点</dt>

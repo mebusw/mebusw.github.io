@@ -7,28 +7,28 @@ tags:
   - 知识管理
   - 上下文工程
 categories:
-  - visualised-theory
-permalink: /visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/
 description: 什么才叫一个"技能"，描述该怎么写，技能里放什么、什么留在旁边，以及一个共享技能要想不出问题需要什么。这篇把"可持续"这三个字讲透：写下来只要几分钟，让它一直对要付每个月的钱。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>水面之下</h1>
 <p>写下一个技能只要几分钟；让它一直保持正确，要付出每个月的成本。这篇讲透水面以下的部分。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 水面之上与水面之下
 
-![水面之上与水面之下](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/top.jpg)
+![水面之上与水面之下](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/top.jpg)
 
 一艘科考船停在水线上，潜水机器人的灯照向水面之下——你看到的那一小块，只是整座冰山的一角。
 
@@ -51,11 +51,11 @@ CONTEXT.md        项目细节，技能运行时才读
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一个每天早上失忆的模型
 
-![一个每天早上失忆的模型](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_an-ai-model-that-forgets-every-morning.jpg)
+![一个每天早上失忆的模型](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_an-ai-model-that-forgets-every-morning.jpg)
 
 除非你把它写下来，否则**每一次和 AI 的对话，都是从零开始**——包括你们团队该怎么干活这件事。
 
@@ -63,11 +63,11 @@ CONTEXT.md        项目细节，技能运行时才读
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 技能，把你的流程交给 AI
 
-![技能把流程交给 AI](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_a-skill-hands-the-ai-your-procedure.jpg)
+![技能把流程交给 AI](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_a-skill-hands-the-ai-your-procedure.jpg)
 
 当一个请求**命中了技能的描述**，或者你**直接叫它的名字**，AI 才会把那一个技能读进上下文。
 
@@ -87,11 +87,11 @@ AI 读到的是：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 技能是什么
 
-![技能是什么](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_a-skill-is-a-written-procedure.jpg)
+![技能是什么](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_a-skill-is-a-written-procedure.jpg)
 
 > "技能是包含指令、脚本和资源的文件夹，Claude 可以在需要时加载它们。"——Anthropic，《Introducing Agent Skills》
 
@@ -118,11 +118,11 @@ collect-sediment-sample/
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 静态上下文与动态上下文
 
-![静态与动态上下文](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_skills-are-dynamic-context.jpg)
+![静态与动态上下文](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_skills-are-dynamic-context.jpg)
 
 **始终加载的是静态的；技能是按需加载的，所以它是动态的。**
 
@@ -136,11 +136,11 @@ collect-sediment-sample/
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 调用技能的两个方式
 
-![调用技能的两个方式](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_two-ways-to-call-a-skill.jpg)
+![调用技能的两个方式](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_two-ways-to-call-a-skill.jpg)
 
 **你按名字叫它：**
 
@@ -163,11 +163,11 @@ collect-sediment-sample
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 什么时候该写一个技能
 
-![什么时候该写一个技能](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_the-third-time-is-the-signal.jpg)
+![什么时候该写一个技能](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_the-third-time-is-the-signal.jpg)
 
 **第三次，就是信号。**
 
@@ -181,11 +181,11 @@ collect-sediment-sample
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 但不是每次重复都配得上一个技能
 
-![不是每次重复都配得上一个技能](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_not-every-repeat-deserves-a-skill.jpg)
+![不是每次重复都配得上一个技能](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_not-every-repeat-deserves-a-skill.jpg)
 
 **写得太早，等于把一个没人验证过的流程固化下来。**
 
@@ -210,11 +210,11 @@ collect-sediment-sample    ← 需要
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 从一次成功的执行里写出来
 
-![从一次成功的执行里写出来](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_write-it-from-a-good-run.jpg)
+![从一次成功的执行里写出来](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_write-it-from-a-good-run.jpg)
 
 来源有两个：**你自己的笔记**，或者**让 AI 把这次对话整理成技能**。
 
@@ -228,11 +228,11 @@ collect-sediment-sample    ← 需要
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 描述：AI 唯一看得见的东西
 
-![描述就是触发器](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_the-description-is-all-the-ai-sees.jpg)
+![描述就是触发器](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_the-description-is-all-the-ai-sees.jpg)
 
 **AI 起初只看到名称和描述。** 描述决定了技能会不会被加载。
 
@@ -247,11 +247,11 @@ run-camera-survey       Film a strip of seabed
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 写那个"时刻"，不是写"内容"
 
-![命名那个时刻，而不是内容](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_name-the-moment-not-the-content.jpg)
+![命名那个时刻，而不是内容](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_name-the-moment-not-the-content.jpg)
 
 描述要回答两件事：**这个技能做什么**，以及**什么时候该用它**——而且要用**人真的会说的话**。
 
@@ -267,11 +267,11 @@ run-camera-survey       Film a strip of seabed
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 技能越多，选择越难
 
-![技能越多，选择越难](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_more-skills-harder-choice.jpg)
+![技能越多，选择越难](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_more-skills-harder-choice.jpg)
 
 长得像的技能会互相干扰：
 
@@ -287,11 +287,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 技能里放什么
 
-![技能里放什么](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-goes-inside_one-skill-one-job.jpg)
+![技能里放什么](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-goes-inside_one-skill-one-job.jpg)
 
 **一个技能，一份工作。**
 
@@ -299,11 +299,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 什么去哪里：这是信息架构
 
-![什么去哪里](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-goes-inside_what-goes-where-is-information-architecture.jpg)
+![什么去哪里](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-goes-inside_what-goes-where-is-information-architecture.jpg)
 
 写技能之前先问一个问题：**这份信息属于哪里？**
 
@@ -318,11 +318,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 什么该留在旁边
 
-![什么该留在旁边](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_beside-the-skill.jpg)
+![什么该留在旁边](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_beside-the-skill.jpg)
 
 **一个好的技能只做一件事。**
 
@@ -330,11 +330,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 谁用、用在哪，决定它要多仔细
 
-![谁用、用在哪](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_who-uses-it-and-where.jpg)
+![谁用、用在哪](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_who-uses-it-and-where.jpg)
 
 | | 范围 | 需要的照料 |
 |---|---|---|
@@ -343,11 +343,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## grill-with-docs：把上下文留在技能旁边
 
-![grill-with-docs 把上下文留在技能边](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_how-grill-me-and-grill-with-docs-work.jpg)
+![grill-with-docs 把上下文留在技能边](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_how-grill-me-and-grill-with-docs-work.jpg)
 
 一个很好的例子（基于 Matt Pocock 的 `grill-with-docs` 技能）：
 
@@ -372,11 +372,11 @@ collect-sediment-sample-copy  （副本）
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 共享它
 
-![共享它](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_shared-skills-are-knowledge-articles.jpg)
+![共享它](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_shared-skills-are-knowledge-articles.jpg)
 
 **一个共享的技能，需要一个负责人、一个版本号和一个复审日期**——这是 Anthropic 的企业指南对每个技能的要求。
 
@@ -399,11 +399,11 @@ review_date: 2027-03-01
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 谁来管共享技能库
 
-![谁来管共享技能库](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_who-owns-the-shared-skill-library.jpg)
+![谁来管共享技能库](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_who-owns-the-shared-skill-library.jpg)
 
 共享的、通用的技能，需要**规则**：谁能新增、谁来检查、谁负责移除。
 
@@ -411,11 +411,11 @@ review_date: 2027-03-01
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 这个技能真的让事情变好了吗
 
-![这个技能真的让事情变好了吗](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_does-the-skill-make-things-better.jpg)
+![这个技能真的让事情变好了吗](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_does-the-skill-make-things-better.jpg)
 
 **用同一个任务跑两遍：一遍带技能，一遍不带。**
 
@@ -443,11 +443,11 @@ review_date: 2027-03-01
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每个技能都是一笔贷款
 
-![每个技能都是一笔贷款](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_every-skill-is-a-loan.jpg)
+![每个技能都是一笔贷款](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_every-skill-is-a-loan.jpg)
 
 **写下来很快；让它一直是对的，要付出每个月的成本。**
 
@@ -459,11 +459,11 @@ review_date: 2027-03-01
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 模型变了，技能没变
 
-![模型变了，技能没变](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-model-changes-the-skill-doesn-t.jpg)
+![模型变了，技能没变](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-model-changes-the-skill-doesn-t.jpg)
 
 **一次模型更新，改变的是"谁在读你的技能"。**
 
@@ -473,11 +473,11 @@ review_date: 2027-03-01
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 退役技能
 
-![退役技能](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_retire-skills.jpg)
+![退役技能](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_retire-skills.jpg)
 
 **把没人用的技能退掉，正确的那个才好找。**
 
@@ -500,11 +500,11 @@ label-cores-alt            未使用
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 整座冰山
 
-![整座冰山](/media/visualised-theory/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-whole-iceberg.jpg)
+![整座冰山](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-whole-iceberg.jpg)
 
 把这一整篇收成一张单子：
 
@@ -527,7 +527,7 @@ Abyss          让技能保持正确才是工作本身
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>三种加载层级</dt>

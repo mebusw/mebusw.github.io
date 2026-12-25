@@ -7,38 +7,38 @@ tags:
   - 需求工程
   - 知识管理
 categories:
-  - visualised-theory
-permalink: /visualised-theory/from-shared-understanding-to-shared-context/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/from-shared-understanding-to-shared-context/
 description: AI 让每个工位都变快了，但整条线并没有变快。这篇从一只秋千讲起，讲清"价值一直是翻译"、"上下文就是需求"这个判断、上下文腐坏的四种形态，以及怎么让 AI 反过来盘问你，把需求问成一页工单。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>从共享理解到共享上下文</h1>
 <p>AI 扔飞镖的速度更快了，但落在哪儿，取决于你递给它什么。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## AI 扔得更快，落点由你决定
 
-![AI 扔得更快，落点由你决定](/media/visualised-theory/from-shared-understanding-to-shared-context/top.jpg)
+![AI 扔得更快，落点由你决定](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/top.jpg)
 
 > **AI 把每一支飞镖都扔得更快。它们落在哪儿，由你递给 AI 的东西决定——也就是那个智能体。而一次 AI 访谈，能和你一起把准星调细。**
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 思想实验：客户真正想要什么
 
-![客户真正想要什么](/media/visualised-theory/from-shared-understanding-to-shared-context/a-thought-experiment_what-the-customer-really-wanted.jpg)
+![客户真正想要什么](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_what-the-customer-really-wanted.jpg)
 
 客户说：
 
@@ -50,11 +50,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 每个工位都上了 AI
 
-![每个工位都上了 AI](/media/visualised-theory/from-shared-understanding-to-shared-context/a-thought-experiment_what-happens-with-ai.jpg)
+![每个工位都上了 AI](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_what-happens-with-ai.jpg)
 
 ```
 销售 → 设计 → 构建 → 评审 → 交付
@@ -66,11 +66,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 目标是整条线的速度
 
-![整条线能承受的速度](/media/visualised-theory/from-shared-understanding-to-shared-context/a-thought-experiment_speed-the-whole-line-can-carry.jpg)
+![整条线能承受的速度](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_speed-the-whole-line-can-carry.jpg)
 
 **目标是"一条更快但仍然平衡的线"，而不是"一个特别快的工位"。**
 
@@ -82,11 +82,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 价值一直是翻译
 
-![价值一直是翻译](/media/visualised-theory/from-shared-understanding-to-shared-context/every-product-is-a-translation_value-was-always-translation.jpg)
+![价值一直是翻译](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_value-was-always-translation.jpg)
 
 一个产品、一项服务、一场演讲——**每一个都在把"某个人想要的东西"翻译成"能解决真问题的东西"。**
 
@@ -98,11 +98,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 定义与构建
 
-![定义与构建](/media/visualised-theory/from-shared-understanding-to-shared-context/every-product-is-a-translation_defining-and-building.jpg)
+![定义与构建](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_defining-and-building.jpg)
 
 **每一份努力都会分成两半：定义要做什么，和把它做出来。**
 
@@ -115,11 +115,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 精确与准确，是两件事
 
-![精确与准确](/media/visualised-theory/from-shared-understanding-to-shared-context/every-product-is-a-translation_precision-and-accuracy.jpg)
+![精确与准确](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_precision-and-accuracy.jpg)
 
 - **精确（Precise）**：别人拿到它，**一个问题都不用问**就能做出来。
 - **准确（Accurate）**：做出来的东西**符合意图，解决了真问题**。
@@ -136,11 +136,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 上下文就是需求
 
-![上下文就是需求](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_what-the-ai-actually-sees.jpg)
+![上下文就是需求](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_what-the-ai-actually-sees.jpg)
 
 > **上下文工程 = 决定 AI 看得到什么，就像需求决定团队做什么一样。**
 
@@ -150,11 +150,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 上下文工程，就是给智能体做需求工程
 
-![上下文工程就是需求工程](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_context-engineering-is-requirements-engineering-for-agents.jpg)
+![上下文工程就是需求工程](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_context-engineering-is-requirements-engineering-for-agents.jpg)
 
 Google 的定义：
 
@@ -168,11 +168,11 @@ Google 的定义：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 静态上下文与动态上下文
 
-![静态与动态上下文](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_static-and-dynamic-context.jpg)
+![静态与动态上下文](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_static-and-dynamic-context.jpg)
 
 **静态的是上班前就布置好的，动态的是上班期间送来的——它们落在同一张工作台上。**
 
@@ -184,11 +184,11 @@ Google 的定义：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 工作台是你在管
 
-![工作台是你在管](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_you-run-the-bench.jpg)
+![工作台是你在管](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_you-run-the-bench.jpg)
 
 **工作台上有什么**：工单、第 3 版图纸、四把扳手。
 **没放上去的**：第 1 版图纸、所有型号的目录。
@@ -200,11 +200,11 @@ Google 的定义：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 工作台上的四种脏
 
-![工作台上的四种脏](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_context-rot.jpg)
+![工作台上的四种脏](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_context-rot.jpg)
 
 **塞得越满的工作台，未必是更好的工作台。** 四种脏东西：
 
@@ -219,11 +219,11 @@ Google 的定义：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 保持台面干净
 
-![保持台面干净](/media/visualised-theory/from-shared-understanding-to-shared-context/context-is-the-requirement_keeping-the-bench-clean.jpg)
+![保持台面干净](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_keeping-the-bench-clean.jpg)
 
 **一种脏，对应一种清理动作。**
 
@@ -238,11 +238,11 @@ Google 的定义：
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 给智能体造上下文：元提示
 
-![元提示](/media/visualised-theory/from-shared-understanding-to-shared-context/creating-context-for-agents_meta-prompting.jpg)
+![元提示](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/creating-context-for-agents_meta-prompting.jpg)
 
 **用一个独立的会话来替你写上下文**：AI 问，你答，然后台面上得到一份干净工单。
 
@@ -257,11 +257,11 @@ AI：谁订这些档期，怎么订？
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## Grill-me：让 AI 盘问你
 
-![Grill-me](/media/visualised-theory/from-shared-understanding-to-shared-context/creating-context-for-agents_grill-me.jpg)
+![Grill-me](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/creating-context-for-agents_grill-me.jpg)
 
 Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地答，最后一轮结束后它把规格写出来——一页纸的工单。**
 
@@ -276,11 +276,11 @@ Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## BRIEF
 
-![BRIEF](/media/visualised-theory/from-shared-understanding-to-shared-context/creating-context-for-agents_brief.jpg)
+![BRIEF](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/creating-context-for-agents_brief.jpg)
 
 前面那个"顾问"系列里的五个动作，今天这场实操展示了其中三个：
 
@@ -294,7 +294,7 @@ Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 收尾
 
@@ -309,7 +309,7 @@ Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>AI 与评审转移</dt>

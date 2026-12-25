@@ -1,0 +1,214 @@
+/* =========================================================
+   AI 人在回路 · AI Human in the Loop
+   从 hancrafted.net 提炼的 Hexo 博客移植样式
+   纯 CSS，无框架依赖
+   ========================================================= */
+
+/* ---------- 1. 设计令牌 ---------- */
+.hl-root{
+  --hl-bg:#fafafa; --hl-fg:#0a0a0a; --hl-card:#fff;
+  --hl-primary:#171717; --hl-accent:#f5f5f5;
+  --hl-muted:#737373; --hl-border:#e5e5e5; --hl-ring:#a1a1a1;
+
+  --hl-sky:#00a5ef; --hl-emerald:#00bb7f; --hl-emerald-lt:#5ee9b5;
+  --hl-amber:#ffd236; --hl-amber-d:#f99c00;
+  --hl-red:#fb2c36; --hl-rose:#ff2357;
+
+  --hl-size-hero:clamp(2.2rem,5vw,3.6rem);
+  --hl-size-heading:clamp(1.8rem,3.8vw,3rem);
+  --hl-size-sub:clamp(1.4rem,3vw,2.2rem);
+  --hl-size-body:1rem; --hl-size-cap:.875rem;
+  --hl-lead-hero:1.1; --hl-lead-heading:1.25; --hl-lead-body:1.8; /* 中文行高放宽 */
+  --hl-track:-.01em; /* 中文不用负字距 */
+  --hl-radius:.625rem; --hl-header-block:4.875rem;
+
+  --hl-ease:cubic-bezier(.2,.7,.2,1);
+  --hl-ease-out:cubic-bezier(.2,0,0,1);
+  --hl-in:.22s; --hl-hov:.15s;
+  --hl-font:ui-sans-serif,system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --hl-mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+}
+.dark .hl-root{
+  --hl-bg:#0a0a0a; --hl-fg:#fafafa; --hl-card:#171717;
+  --hl-primary:#e5e5e5; --hl-accent:#262626;
+  --hl-muted:#a1a1a1; --hl-border:#ffffff1a; --hl-ring:#737373;
+}
+
+/* ---------- 2. 关键帧（移植自 hancrafted） ---------- */
+@keyframes hl-rise{0%{opacity:0;translate:0 1.5rem}to{opacity:1;translate:0 0}}
+@keyframes hl-fade{0%{opacity:0}to{opacity:1}}
+@keyframes hl-caret-on{0%,to{visibility:visible}}
+@keyframes hl-caret-blink{50%{opacity:0}}
+@keyframes hl-drift{0%,to{transform:translate(0)scale(1)}50%{transform:translate(16px,-12px)scale(1.04)}}
+
+/* ---------- 3. 页面骨架 ---------- */
+.hl-page{background:var(--hl-bg);color:var(--hl-fg);font-family:var(--hl-font);line-height:var(--hl-lead-body)}
+.hl-wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+
+/* 顶部大标题（打字机） */
+.hl-hero{padding:calc(var(--hl-header-block) + 3rem) 0 3rem;position:relative;overflow:hidden}
+.hl-hero h1{
+  font-size:var(--hl-size-hero);line-height:var(--hl-lead-hero);letter-spacing:var(--hl-track);
+  font-weight:600;margin:0 0 1rem;text-wrap:balance;
+}
+.hl-hero p{font-size:var(--hl-size-cap);color:var(--hl-muted);max-width:42rem;margin:0}
+
+/* ---------- 4. 打字机 ---------- */
+.hl-typed{position:relative}
+.hl-typed .hl-char{position:relative;opacity:0}
+.hl-typed .hl-char::after{
+  content:"";visibility:hidden;width:.08em;min-width:2px;background:currentColor;
+  position:absolute;top:.1em;bottom:.1em;left:100%;
+}
+.hl-on .hl-char{animation:hl-fade 1ms step-end var(--d,0ms) forwards}
+.hl-on .hl-char::after{
+  animation:hl-caret-on var(--h,40ms) step-end var(--d,0ms) forwards,
+            hl-caret-blink .53s step-end infinite;
+}
+
+/* ---------- 5. 分节 / 卡片 ---------- */
+.hl-slide{padding:3.5rem 0;border-top:1px solid var(--hl-border);position:relative}
+.hl-slide:first-of-type{border-top:0}
+.hl-slide h2{font-size:var(--hl-size-heading);line-height:var(--hl-lead-heading);letter-spacing:var(--hl-track);font-weight:600;margin:0 0 1rem;text-wrap:balance}
+.hl-slide h3{font-size:var(--hl-size-sub);font-weight:600;margin:2rem 0 .75rem}
+.hl-slide h4{font-size:1.05rem;font-weight:600;margin:1.5rem 0 .5rem}
+.hl-slide p{margin:0 0 1rem}
+.hl-slide img,.hl-slide svg{max-width:100%;height:auto;display:block;margin:1.5rem auto}
+.hl-slide figure{margin:2rem 0;text-align:center}
+.hl-slide figcaption{font-size:var(--hl-size-cap);color:var(--hl-muted);margin-top:.5rem}
+
+/* Why / How / What 三栏 */
+.hl-columns{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));margin:2rem 0}
+.hl-column{position:relative;border-top:1px solid var(--hl-border);padding-top:1.75rem}
+.hl-column::before{
+  content:"";position:absolute;top:-1px;left:0;height:3px;width:100%;
+  background:var(--hl-primary);transform:scaleX(.18);transform-origin:left;
+  transition:transform var(--hl-in) var(--hl-ease);
+}
+.hl-column:hover::before{transform:scaleX(1)}
+.hl-column .hl-kicker{display:block;font-size:var(--hl-size-heading);line-height:1;color:var(--hl-muted);opacity:.5;transition:opacity var(--hl-in) var(--hl-ease)}
+.hl-column:hover .hl-kicker{opacity:1}
+.hl-column h3{margin:.5rem 0 .5rem}
+
+/* 插画卡片 */
+.hl-card{
+  display:block;border:1px solid var(--hl-border);border-radius:var(--hl-radius);
+  background:var(--hl-card);padding:1.25rem;text-decoration:none;color:inherit;
+  transition:transform var(--hov) var(--hl-ease),border-color var(--hov) var(--hl-ease),box-shadow var(--hov) var(--hl-ease);
+}
+.hl-card:hover{transform:translateY(-2px);border-color:var(--hl-ring);box-shadow:0 8px 24px -12px rgb(0 0 0/.18)}
+.hl-card h3{margin:.35rem 0 .5rem;font-size:1.15rem;font-weight:600}
+.hl-card p{margin:0;color:var(--hl-muted);font-size:.95rem}
+.hl-grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));margin:2rem 0}
+
+/* 讲者备注 */
+.hl-notes{margin:2.5rem 0;border:1px dashed var(--hl-border);border-radius:var(--hl-radius);padding:1rem 1.25rem;background:color-mix(in oklab,var(--hl-card) 60%,var(--hl-bg))}
+.hl-notes summary{cursor:pointer;font-weight:600;font-size:.95rem;list-style:none}
+.hl-notes summary::-webkit-details-marker{display:none}
+.hl-notes summary::before{content:"▸ ";color:var(--hl-muted)}
+.hl-notes[open] summary::before{content:"▾ "}
+.hl-notes dl{margin:.75rem 0 0;display:grid;grid-template-columns:auto 1fr;gap:.4rem 1rem}
+.hl-notes dt{font-weight:600;font-size:.9rem}
+.hl-notes dd{margin:0;font-size:.95rem;color:var(--hl-muted)}
+
+/* 引文编号 */
+.hl-cite{font-size:.7em;vertical-align:super;color:var(--hl-sky);text-decoration:none}
+
+/* ---------- 6. 滚动入场 ---------- */
+@media (prefers-reduced-motion:no-preference){
+  .hl-reveal{opacity:0;transform:translateY(1.5rem)}
+  .hl-reveal.hl-shown{animation:hl-rise .4s var(--hl-ease-out) forwards}
+  .hl-hero .hl-typed{animation:hl-drift 24s ease-in-out infinite}
+}
+
+/* ---------- 7. 打印 ---------- */
+@media print{
+  .hl-notes,.hl-card:hover{box-shadow:none}
+  .hl-reveal{opacity:1;transform:none}
+}
+
+/* =========================================================
+   8. 抵消 landscape 主题对正文的默认样式
+   （必须在主题 CSS 之后加载；本文件由文章内 <link> 引入）
+   ========================================================= */
+.hl-root,
+.hl-root .article-entry{
+  font-family:var(--hl-font);
+  color:var(--hl-fg);
+  line-height:var(--hl-lead-body);
+}
+.hl-root .article-entry p,
+.hl-root p{line-height:var(--hl-lead-body);margin:0 0 1rem}
+.hl-root .article-entry h1,
+.hl-root .article-entry h2,
+.hl-root .article-entry h3,
+.hl-root .article-entry h4,
+.hl-root .article-entry h5,
+.hl-root .article-entry h6,
+.hl-root h1,.hl-root h2,.hl-root h3,.hl-root h4{
+  font-family:var(--hl-font);
+  font-weight:600;
+  letter-spacing:var(--hl-track);
+  text-align:left;
+  border:0;
+  background:none;
+  padding:0;
+}
+.hl-root .article-entry blockquote,
+.hl-root blockquote{
+  font-family:var(--hl-font);
+  text-align:left;
+  font-style:normal;
+  color:var(--hl-muted);
+  margin:1.75rem 0;
+  padding:.15rem 0 .15rem 1.1rem;
+  border-left:3px solid var(--hl-border);
+  background:none;
+}
+.hl-root .article-entry ul,
+.hl-root .article-entry ol,
+.hl-root ul,.hl-root ol{padding-left:1.4rem}
+.hl-root li{margin:.35rem 0}
+.hl-root .article-entry table,
+.hl-root table{
+  width:100%;border-collapse:collapse;font-size:.95rem;
+}
+.hl-root .article-entry th,
+.hl-root th{
+  text-align:left;border-bottom:2px solid var(--hl-border);
+  padding:.6rem .7rem;font-weight:600;background:none;
+}
+.hl-root .article-entry td,
+.hl-root td{border-bottom:1px solid var(--hl-border);padding:.6rem .7rem}
+.hl-root .article-entry a,
+.hl-root a{color:var(--hl-sky)}
+.hl-root code{
+  font-family:var(--hl-mono);
+  font-size:.9em;
+  background:color-mix(in oklab,var(--hl-fg) 8%,transparent);
+  padding:.12em .38em;border-radius:4px;
+}
+.hl-root pre{
+  background:color-mix(in oklab,var(--hl-fg) 6%,transparent);
+  padding:1rem 1.15rem;border-radius:var(--hl-radius);overflow:auto;
+}
+.hl-root pre code{background:none;padding:0}
+.hl-root img{
+  border:1px solid var(--hl-border);
+  border-radius:var(--hl-radius);
+  box-shadow:0 10px 30px -20px rgb(0 0 0/.35);
+  margin:1.75rem auto;
+}
+/* 章节标题更紧凑一些，贴合杂志式排版 */
+.hl-slide h2{
+  font-size:clamp(1.55rem,2.9vw,2.3rem);
+  line-height:1.25;
+  margin:0 0 1.1rem;
+  padding-top:.25rem;
+}
+.hl-slide h3{font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.35}
+.hl-slide h4{font-size:1.05rem}
+.hl-hero h1{font-size:clamp(2.1rem,4.4vw,3.2rem)}
+.hl-hero{padding-top:2.5rem;padding-bottom:2rem}
+.hl-slide{padding:2.75rem 0}
+.hl-wrap{max-width:46rem}

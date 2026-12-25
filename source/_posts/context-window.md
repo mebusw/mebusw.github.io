@@ -7,40 +7,40 @@ tags:
   - 注意力
   - Token
 categories:
-  - visualised-theory
-permalink: /visualised-theory/context-window/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/context-window/
 description: 一个交互页面拆开上下文窗口的六个部分：聊天、时间线、窗口、分类、细节、注意力。看完你会知道窗口里到底装了什么、为什么会从中间开始模糊，以及怎么把它可视化出来看。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>上下文窗口</h1>
 <p>你的 AI 不是忘了，它只是不看了。这个页面把窗口的六个部分全部摊开给你看。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你的 AI 没忘，它只是不看了
 
 窗口占用 64%，注意力按消息分配。
 
-![你的 AI 没忘，它只是不看了](/media/visualised-theory/context-window/top.jpg)
+![你的 AI 没忘，它只是不看了](/media/ai-human-in-the-loop/context-window/top.jpg)
 
 这个页面可以自己拖动：**把窗口的填充条拖到不同位置**，看每条消息分到多少注意力；**点开每一块**，看它到底由什么组成。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 六个部分，全部打开
 
-![六个部分，全部打开](/media/visualised-theory/context-window/play.jpg)
+![六个部分，全部打开](/media/ai-human-in-the-loop/context-window/play.jpg)
 
 这是一个真实场景的完整快照：一段夏季派对对话，第 28 步里的第 25 步——正好在第 24 步的**自动压缩**之后。六个部分全部显示，工具栏和头部控件全部打开。
 
@@ -54,11 +54,11 @@ description: 一个交互页面拆开上下文窗口的六个部分：聊天、�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 为什么 · 怎么做 · 是什么
 
-![为什么 · 怎么做 · 是什么](/media/visualised-theory/context-window/about.jpg)
+![为什么 · 怎么做 · 是什么](/media/ai-human-in-the-loop/context-window/about.jpg)
 
 ### AI 会忘掉一小时前你告诉它的事
 
@@ -78,7 +78,7 @@ description: 一个交互页面拆开上下文窗口的六个部分：聊天、�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 动手要点
 
@@ -89,7 +89,7 @@ description: 一个交互页面拆开上下文窗口的六个部分：聊天、�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>这页在讲什么</dt>

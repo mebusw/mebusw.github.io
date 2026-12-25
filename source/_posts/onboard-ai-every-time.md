@@ -7,30 +7,30 @@ tags:
   - 委派
   - 智能体
 categories:
-  - visualised-theory
-permalink: /visualised-theory/onboard-ai-every-time/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/onboard-ai-every-time/
 description: AI 什么都懂，但每次开工都从第一天开始。这篇把它当成一位会失忆的天才顾问，讲清五个让你吃亏的特征、五个对应的动作，以及一条把两者串起来的人类在环工作流。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>把 AI 当成一位会失忆的天才顾问</h1>
 <p>它什么都会，但每隔一段时间就把你忘干净，所以每个任务都要重新入职一次。这篇给你一套可以直接照做的流程：五个特征、五招动作，外加一条人类在环的工作流。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 三张工牌，都写着"第一天"
 
 先设想你把一份工作交给一位外部顾问。他什么都会——懂行、快、随叫随到。但有两条前提条件：一，他每隔一段时间就把你忘干净；二，每个新任务在他那里都从第一天开始。
 
-![AI 的三张工牌，每一张都写着"第一天"](/media/visualised-theory/onboard-ai-every-time/top.jpg)
+![AI 的三张工牌，每一张都写着"第一天"](/media/ai-human-in-the-loop/onboard-ai-every-time/top.jpg)
 
 AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得多，可它不记得你和它之间的任何一次对话。周一你让它给 200 位同事拟邀请函，周三你让它写一封给供应商的邮件——到了周三，它对周一一无所知。
 
@@ -40,7 +40,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 思想实验：先把你放到新人的位置上
 
@@ -48,7 +48,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 你刚入职，第一周就接到一个任务：规划公司今年夏天的年会——200 名员工，分布在欧洲五个办公室。在你按下任何一个预订键之前，先想一想：要把这件事做好，你需要哪些信息才能动手？
 
-![思想实验：新员工第一天需要被回答的问题](/media/visualised-theory/onboard-ai-every-time/the-thought-experiment.jpg)
+![思想实验：新员工第一天需要被回答的问题](/media/ai-human-in-the-loop/onboard-ai-every-time/the-thought-experiment.jpg)
 
 你脑子里冒出来的头几个问题大概是这些：
 
@@ -60,7 +60,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 那些没人会想到要问的问题
 
@@ -72,7 +72,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 这一层上下文有个共同点：它们不在任何一份文档里，而是活在反馈、文化和习惯之中。就连你自己，也经常忘记交接。
 
-![你问的问题，和你根本想不到要问的问题](/media/visualised-theory/onboard-ai-every-time/the-thought-experiment_you-are-the-new-hire.jpg)
+![你问的问题，和你根本想不到要问的问题](/media/ai-human-in-the-loop/onboard-ai-every-time/the-thought-experiment_you-are-the-new-hire.jpg)
 
 现在换个角色：你是那个要把任务交出去的人。周一早上派活，周五要交方案。而接手的这位，对你刚才说的这一切一无所知。
 
@@ -80,7 +80,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 他的五个特征，每一条都要你买单
 
@@ -92,7 +92,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 - **C · 自信（Confident）**：你没说预算，它就自己挑一个，然后像那是既定事实一样，把整件事都围着这个数规划。
 - **E · 每个字都计费（Every word billed）**：它读的字、它写出的字都算钱。而你多问一句，整段对话就要被重新读一遍——包括它自己写的那几页。
 
-![这位顾问的五个特征](/media/visualised-theory/onboard-ai-every-time/the-thought-experiment_pay-the-price.jpg)
+![这位顾问的五个特征](/media/ai-human-in-the-loop/onboard-ai-every-time/the-thought-experiment_pay-the-price.jpg)
 
 再加一条压轴的：**失忆**。每次对话结束，它什么都不记得，你得重新入职它，每个任务都从零开始。
 
@@ -100,7 +100,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一条提示词的代价
 
@@ -110,7 +110,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 你拿回一份很长的、很漂亮的方案。看起来已经完成了。
 
-![一条提示词，换回一份精致的长答案](/media/visualised-theory/onboard-ai-every-time/the-thought-experiment_one-prompt.jpg)
+![一条提示词，换回一份精致的长答案](/media/ai-human-in-the-loop/onboard-ai-every-time/the-thought-experiment_one-prompt.jpg)
 
 但凑近看，五条特征全在方案里留下了痕迹：
 
@@ -126,13 +126,13 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 五个动作
 
 好的一面是：五个特征，五个动作，一一对应。
 
-![交给这位顾问的五个动作](/media/visualised-theory/onboard-ai-every-time/five-moves-to-brief-a-freelancer.jpg)
+![交给这位顾问的五个动作](/media/ai-human-in-the-loop/onboard-ai-every-time/five-moves-to-brief-a-freelancer.jpg)
 
 - **B · 拆开（Break it down）**：把大任务拆成小任务，按顺序一件一件解决。
 - **R · 先写需求（Requirements first）**：先把需求写下来、签掉字，再让 AI 动手。
@@ -144,11 +144,11 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 五招对五性，哪一招在挡哪一个
 
-![五个动作与五个特征的对应矩阵](/media/visualised-theory/onboard-ai-every-time/five-moves-to-brief-a-freelancer_manage-the-price.jpg)
+![五个动作与五个特征的对应矩阵](/media/ai-human-in-the-loop/onboard-ai-every-time/five-moves-to-brief-a-freelancer_manage-the-price.jpg)
 
 这张矩阵图说清了每一招各自在挡哪一个特征。每一招都有它的理由，也都有它的边界：
 
@@ -160,13 +160,13 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 落到具体流程：你的第一条人类在环的智能体工作流
 
 五招在真实任务上长什么样？我们拿"办年会"完整走一遍。
 
-![从 Plan 到 Requirements 到 Research 到 Page 的四段式工作流](/media/visualised-theory/onboard-ai-every-time/five-moves-to-brief-a-freelancer_first-human-in-the-loop-agentic-workflow.jpg)
+![从 Plan 到 Requirements 到 Research 到 Page 的四段式工作流](/media/ai-human-in-the-loop/onboard-ai-every-time/five-moves-to-brief-a-freelancer_first-human-in-the-loop-agentic-workflow.jpg)
 
 **第一段 · Plan（拆开 + 采访）**
 
@@ -194,7 +194,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 收尾：一张明天就能用的清单
 
@@ -213,7 +213,7 @@ AI 就是这样一位顾问。它掌握的知识比大多数资深员工多得�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>失忆是设计使然</dt>

@@ -7,24 +7,24 @@ tags:
   - 注意力
   - 工作流设计
 categories:
-  - visualised-theory
-permalink: /visualised-theory/ai-attention-span/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/ai-attention-span/
 description: 长对话会像长途电话一样丢中间。AI 的注意力跨度就是它的上下文窗口——一份必须主动管理的有限资源。这篇讲清它为什么丢、丢了什么，以及怎么用"一件事一个对话 + 交接单"的习惯把损失降到最低。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>AI 的注意力跨度</h1>
 <p>长对话会像长途电话一样丢掉中间。这一篇讲清 AI 为什么丢、丢了什么，以及你该怎么管住它。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 先做个思想实验
 
@@ -36,13 +36,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 你打了一通电话，本来只想把一件事定下来。一小时后挂断，你记得开头的几句、结尾的几句，中间某个特别有意思的瞬间——但**当初打电话要解决的那件事，反倒还没落实**。
 
-![一通长途电话](/media/visualised-theory/ai-attention-span/thought-experiment_the-long-phone-call-story.jpg)
+![一通长途电话](/media/ai-human-in-the-loop/ai-attention-span/thought-experiment_the-long-phone-call-story.jpg)
 
 这在心理学里叫**首因效应（primacy effect）**：开场第一句定下了整通对话的框架，后面所有内容都在这个框架里被理解。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## AI 也会忘中间
 
@@ -52,13 +52,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 - **最新的几条消息**会被真正用上
 - **夹在中间的东西**——包括你自己第一条消息里定的那些约束——会丢
 
-![AI 也会忘中间](/media/visualised-theory/ai-attention-span/thought-experiment_ai-forgets-the-middle-too.jpg)
+![AI 也会忘中间](/media/ai-human-in-the-loop/ai-attention-span/thought-experiment_ai-forgets-the-middle-too.jpg)
 
 > 跟姐姐打电话，忘掉一个细节只是好笑；跟有 deadline 的项目打交道，忘掉一个细节就是真金白银。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## AI 的注意力从哪来
 
@@ -68,13 +68,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 每发一条消息，整段对话都会被重新交给模型一次。而这段空间是有限的——它叫**上下文窗口（context window）**。
 
-![上下文窗口](/media/visualised-theory/ai-attention-span/the-ais-attention-span_the-context-window.jpg)
+![上下文窗口](/media/ai-human-in-the-loop/ai-attention-span/the-ais-attention-span_the-context-window.jpg)
 
 你在聊天框里看到的文字，只是窗口里的一小部分。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 窗口填满之后
 
@@ -85,11 +85,11 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 - 有一个**被反复提及的细节**会存活下来
 - 回答质量下滑——这叫**上下文腐坏（context rot）**
 
-![窗口填满之后](/media/visualised-theory/ai-attention-span/the-ais-attention-span_what-happens-when-the-bar-fills-up.jpg)
+![窗口填满之后](/media/ai-human-in-the-loop/ai-attention-span/the-ais-attention-span_what-happens-when-the-bar-fills-up.jpg)
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 注意力是一份预算
 
@@ -97,7 +97,7 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 绝大部分分给了最初几行和最新消息；中间的一切——包括你的第一条消息——分到剩下的那点，越往后越薄，薄到不值得信任。
 
-![注意力是一份预算](/media/visualised-theory/ai-attention-span/the-ais-attention-span_attention-is-a-budget.jpg)
+![注意力是一份预算](/media/ai-human-in-the-loop/ai-attention-span/the-ais-attention-span_attention-is-a-budget.jpg)
 
 这个现象有个学名：**Lost in the Middle（迷失在中间）**。
 
@@ -107,13 +107,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 到目前为止我们学到了
 
 长对话之所以像长途电话，是因为**AI 的注意力跨度就是它的上下文窗口**——一份需要你主动管理的有限资源。
 
-![我们学到了什么](/media/visualised-theory/ai-attention-span/the-ais-attention-span_what-we-learned-so-far.jpg)
+![我们学到了什么](/media/ai-human-in-the-loop/ai-attention-span/the-ais-attention-span_what-we-learned-so-far.jpg)
 
 | 人类注意力 | AI 的注意力 |
 |---|---|
@@ -124,13 +124,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 窗口里到底装了什么
 
 你以为窗口里只有你和 AI 的对话？**不是。**
 
-![上下文窗口里到底有什么](/media/visualised-theory/ai-attention-span/what-fills-the-window_whats-really-in-the-window.jpg)
+![上下文窗口里到底有什么](/media/ai-human-in-the-loop/ai-attention-span/what-fills-the-window_whats-really-in-the-window.jpg)
 
 在你打出第一个字之前，窗口里已经装着：
 
@@ -139,13 +139,13 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一个"无辜"的问题
 
 聊天框里你只写了一句话，窗口里却塞进了二十页。
 
-![一个无辜的问题](/media/visualised-theory/ai-attention-span/what-fills-the-window_one-innocent-question.jpg)
+![一个无辜的问题](/media/ai-human-in-the-loop/ai-attention-span/what-fills-the-window_one-innocent-question.jpg)
 
 例子：AI 读了一个 `catering-offers.pdf`。对于超过 10 页的 PDF，工具会**按最多 20 页一段**读取，输出是**页面文字 + 页面截图**，平均**每页约 2,700 tokens**。
 
@@ -153,19 +153,19 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 聊天看起来一样，窗口却不同
 
 左边是压缩前的完整窗口，右边是**自动压缩（auto-compaction）之后的同一个窗口**。屏幕上，你看到的仍然是一段连续不断的对话。
 
-![聊天看起来一样](/media/visualised-theory/ai-attention-span/what-fills-the-window_you-cant-watch-the-meter.jpg)
+![聊天看起来一样](/media/ai-human-in-the-loop/ai-attention-span/what-fills-the-window_you-cant-watch-the-meter.jpg)
 
 > **这就是为什么不能靠眼睛判断**：你无法直接看出窗口里还有多少、哪部分已经被压缩掉了。所以你需要下面这些习惯，而不是一个仪表盘。
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 管住它：靠习惯，不靠仪表盘
 
@@ -173,7 +173,7 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 ## 日常习惯
 
-![日常习惯](/media/visualised-theory/ai-attention-span/managing-the-attention-span_everyday-habits.jpg)
+![日常习惯](/media/ai-human-in-the-loop/ai-attention-span/managing-the-attention-span_everyday-habits.jpg)
 
 - **把项目拆成"活"**，一个对话只干一件活
 - **每次只带一份简短的交接说明**进入下一个对话
@@ -181,11 +181,11 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 大一点的项目怎么办
 
-![大项目的工作流](/media/visualised-theory/ai-attention-span/managing-the-attention-span_the-workflow-for-bigger-projects.jpg)
+![大项目的工作流](/media/ai-human-in-the-loop/ai-attention-span/managing-the-attention-span_the-workflow-for-bigger-projects.jpg)
 
 - 先把项目**拆开**
 - 留**一个对话当规划者**，负责拆解和分派
@@ -195,11 +195,11 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 人在回路的工作流
 
-![人在回路的工作流](/media/visualised-theory/ai-attention-span/managing-the-attention-span_human-in-the-loop-workflow.jpg)
+![人在回路的工作流](/media/ai-human-in-the-loop/ai-attention-span/managing-the-attention-span_human-in-the-loop-workflow.jpg)
 
 这是完整版的流程，也是这个系列后面几集会反复用到的骨架。
 
@@ -211,11 +211,11 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 恭喜
 
-![你已经知道它的手感了](/media/visualised-theory/ai-attention-span/managing-the-attention-span_now-you-know-how-it-feels.jpg)
+![你已经知道它的手感了](/media/ai-human-in-the-loop/ai-attention-span/managing-the-attention-span_now-you-know-how-it-feels.jpg)
 
 你现在知道它是什么手感了。
 
@@ -223,7 +223,7 @@ description: 长对话会像长途电话一样丢中间。AI 的注意力跨度�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>即使是长输入模型也测到了</dt>

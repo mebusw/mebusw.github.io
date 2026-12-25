@@ -7,38 +7,38 @@ tags:
   - 工作流
   - 质量控制
 categories:
-  - visualised-theory
-permalink: /visualised-theory/human-in-the-loop/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/human-in-the-loop/
 description: AI 接下一个大活儿，交回来的东西"看起来对"但其实不对。这篇讲为什么必须留在回路里、怎么拆成阶段并逐段验收，以及一个可以照着跑的六阶段工作流。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>人在回路中</h1>
 <p>跑通你的第一个 AI 工作流。你是管理者：AI 干每一段活，你在每次交接之间检查一遍。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 你的第一个 AI 工作流
 
 六个阶段，配好现成的提示词：AI 干每一段活，你在每次交接之间检查一遍。
 
-![你的第一个 AI 工作流](/media/visualised-theory/human-in-the-loop/top.jpg)
+![你的第一个 AI 工作流](/media/ai-human-in-the-loop/human-in-the-loop/top.jpg)
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 一条真实的工作流
 
-![人在回路的工作流](/media/visualised-theory/human-in-the-loop/play.jpg)
+![人在回路的工作流](/media/ai-human-in-the-loop/human-in-the-loop/play.jpg)
 
 这是"从一份资料到一套测验题"的工作流：三个阶段，从目标到一套测验题，外加一个可复用的技能。每段活一个新对话，你检查每一份产出。
 
@@ -59,11 +59,11 @@ description: AI 接下一个大活儿，交回来的东西"看起来对"但其�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 为什么 · 怎么做 · 是什么
 
-![为什么 · 怎么做 · 是什么](/media/visualised-theory/human-in-the-loop/about.jpg)
+![为什么 · 怎么做 · 是什么](/media/ai-human-in-the-loop/human-in-the-loop/about.jpg)
 
 ### AI 交回来的东西"看起来对"，其实不对
 
@@ -81,7 +81,7 @@ description: AI 接下一个大活儿，交回来的东西"看起来对"但其�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 三条可落地的做法
 
@@ -91,7 +91,7 @@ description: AI 接下一个大活儿，交回来的东西"看起来对"但其�
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>这个页面在讲什么</dt>

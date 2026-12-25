@@ -7,28 +7,28 @@ tags:
   - 知识管理
   - 文档即上下文
 categories:
-  - visualised-theory
-permalink: /visualised-theory/maintaining-markdown-for-ai/
+  - ai-human-in-the-loop
+permalink: /ai-human-in-the-loop/maintaining-markdown-for-ai/
 description: AI 把写文档的成本打下去了，却把验证文档的成本抬上去了。活儿转移了——而验证那一半，谁也替不了你。这篇讲清 Markdown 在 AI 工作流里的位置、力气该花在哪三条边界上，以及怎么用确定性工具把机器那一半管住。
 ---
 
-<link rel="stylesheet" href="/css/visualised-theory.css">
-<script src="/js/visualised-theory.js" defer></script>
+<link rel="stylesheet" href="/css/ai-human-in-the-loop.css">
+<script src="/js/ai-human-in-the-loop.js" defer></script>
 
-<div class="vt-root vt-page">
+<div class="hl-root hl-page">
 
-<div class="vt-hero vt-wrap">
+<div class="hl-hero hl-wrap">
 <h1 data-typewriter>为 AI 维护 Markdown</h1>
 <p>AI 把写文档的成本打下去了，却把验证文档的成本抬了上去。活儿转移了——而验证那一半，谁也替不了你。</p>
 </div>
 
-<div class="vt-wrap">
+<div class="hl-wrap">
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## Markdown 在 AI 工作流里的位置
 
-![Markdown 在 AI 工作流里的位置](/media/visualised-theory/maintaining-markdown-for-ai/markdown-in-ai-workflows.jpg)
+![Markdown 在 AI 工作流里的位置](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/markdown-in-ai-workflows.jpg)
 
 一个纯文本文件，底下没有任何机械结构。**真正重要的是它被怎么消费、什么时候被消费。**
 
@@ -44,11 +44,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 产量跑赢复核
 
-![产量跑赢复核](/media/visualised-theory/maintaining-markdown-for-ai/volume-outruns-review.jpg)
+![产量跑赢复核](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/volume-outruns-review.jpg)
 
 **两件不同的事在同时变难：**
 
@@ -59,11 +59,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 力气花在哪：三条边界
 
-![力气花在哪](/media/visualised-theory/maintaining-markdown-for-ai/where-the-effort-goes.jpg)
+![力气花在哪](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes.jpg)
 
 | | 谁来做 |
 |---|---|
@@ -73,11 +73,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 机器能查什么
 
-![机器能查什么](/media/visualised-theory/maintaining-markdown-for-ai/where-the-effort-goes_what-the-machine-verifies.jpg)
+![机器能查什么](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-the-machine-verifies.jpg)
 
 **语法和结构检查**：确定性、毫秒级、不需要语言模型。
 
@@ -85,11 +85,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## AI 能加速什么
 
-![AI 能加速什么](/media/visualised-theory/maintaining-markdown-for-ai/where-the-effort-goes_what-ai-accelerates.jpg)
+![AI 能加速什么](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-ai-accelerates.jpg)
 
 **把文档正文和源手册交叉比对，标出可能不一致的地方，供人复核。**
 
@@ -105,11 +105,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 什么只能由人来判断
 
-![什么只能由人来判断](/media/visualised-theory/maintaining-markdown-for-ai/where-the-effort-goes_what-remains-human.jpg)
+![什么只能由人来判断](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-remains-human.jpg)
 
 > **这是任何机器和语言模型都无法知道的事实真相。**
 
@@ -121,11 +121,11 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## Google OKF
 
-![Google OKF](/media/visualised-theory/maintaining-markdown-for-ai/google-okf.jpg)
+![Google OKF](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/google-okf.jpg)
 
 **一套标准化的 frontmatter schema，用来治理 AI 知识库。**
 
@@ -146,11 +146,11 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 给 AI 掌舵
 
-![给 AI 掌舵](/media/visualised-theory/maintaining-markdown-for-ai/steering-the-ai.jpg)
+![给 AI 掌舵](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai.jpg)
 
 **一份文档可以告诉你"该有多少人相信它"。**
 
@@ -158,11 +158,11 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 跑在一个 100% 确定性的内核上
 
-![确定性内核](/media/visualised-theory/maintaining-markdown-for-ai/steering-the-ai_deterministic-core.jpg)
+![确定性内核](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_deterministic-core.jpg)
 
 **一个机制，三个触发点，一个确定性内核。**
 
@@ -176,11 +176,11 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 现场演示
 
-![现场演示](/media/visualised-theory/maintaining-markdown-for-ai/steering-the-ai_live-demo.jpg)
+![现场演示](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_live-demo.jpg)
 
 **跑给你看。**
 
@@ -191,11 +191,11 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 功能路线图
 
-![功能路线图](/media/visualised-theory/maintaining-markdown-for-ai/steering-the-ai_feature-roadmap.jpg)
+![功能路线图](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_feature-roadmap.jpg)
 
 **三个已发布，三个在计划中。**
 
@@ -210,11 +210,11 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<div class="vt-slide vt-reveal">
+<div class="hl-slide hl-reveal">
 
 ## 验证的那一半归你
 
-![验证的那一半归你](/media/visualised-theory/maintaining-markdown-for-ai/the-verifying-half-is-yours.jpg)
+![验证的那一半归你](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/the-verifying-half-is-yours.jpg)
 
 回到那张维恩图，把人的那一块点亮，其余全部压暗。
 
@@ -228,7 +228,7 @@ stale_after: 2026-09-21T00:00:00Z
 
 </div>
 
-<details class="vt-notes">
+<details class="hl-notes">
 <summary>讲者备注 / 背景资料</summary>
 <dl>
 <dt>三种加载成本</dt>

@@ -1,5 +1,5 @@
 /* =========================================================
-   可视化理论 · Visualised Theory
+   AI 人在回路 · AI Human in the Loop
    极简 vanilla JS：打字机 + 滚动入场 + 目录
    约 60 行，无依赖，可直接放进 Hexo 的 source/js/
    ========================================================= */
@@ -16,11 +16,11 @@
     words.forEach(function (w) {
       if (/^\s+$/.test(w)) { el.appendChild(document.createTextNode(w)); return; }
       var word = document.createElement('span');
-      word.className = 'vt-word';
+      word.className = 'hl-word';
       word.style.whiteSpace = 'nowrap';
       Array.prototype.forEach.call(w, function (ch) {
         var s = document.createElement('span');
-        s.className = 'vt-char';
+        s.className = 'hl-char';
         s.textContent = ch;
         /* 每个字：--d 累计延迟，--h 该字停留时长（中文按 2x 权重更均匀） */
         var dur = /[\u4e00-\u9fff]/.test(ch) ? 110 : 55;
@@ -33,21 +33,21 @@
       el.appendChild(word);
     });
     requestAnimationFrame(function () {
-      requestAnimationFrame(function () { el.classList.add('vt-on'); });
+      requestAnimationFrame(function () { el.classList.add('hl-on'); });
     });
   }
 
   /* ---------- 2. 滚动入场 ---------- */
   function reveal() {
-    var els = document.querySelectorAll('.vt-reveal');
+    var els = document.querySelectorAll('.hl-reveal');
     if (!('IntersectionObserver' in window) || reduce) {
-      els.forEach(function (e) { e.classList.add('vt-shown'); });
+      els.forEach(function (e) { e.classList.add('hl-shown'); });
       return;
     }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) {
-          en.target.classList.add('vt-shown');
+          en.target.classList.add('hl-shown');
           io.unobserve(en.target);
         }
       });
@@ -57,15 +57,15 @@
 
   /* ---------- 3. 自动目录 ---------- */
   function toc() {
-    var box = document.querySelector('[data-vt-toc]');
+    var box = document.querySelector('[data-hl-toc]');
     if (!box) return;
-    var heads = [].slice.call(document.querySelectorAll('.vt-slide h2, .vt-slide h3'));
+    var heads = [].slice.call(document.querySelectorAll('.hl-slide h2, .hl-slide h3'));
     if (!heads.length) { box.remove(); return; }
     var html = '<ul>';
     heads.forEach(function (h, i) {
-      var id = h.id || ('vt-' + i);
+      var id = h.id || ('hl-' + i);
       h.id = id;
-      html += '<li class="' + (h.tagName === 'H3' ? 'vt-sub' : '') + '"><a href="#' + id + '">' +
+      html += '<li class="' + (h.tagName === 'H3' ? 'hl-sub' : '') + '"><a href="#' + id + '">' +
         h.textContent.replace(/<[^>]+>/g, '') + '</a></li>';
     });
     box.innerHTML = html + '</ul>';
