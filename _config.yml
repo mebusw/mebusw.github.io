@@ -115,3 +115,15 @@ sitemap:
   rel: false
   tags: true
   categories: true
+
+# ---------------------------------------------------------------------------
+# 主题配置（landscape）
+# ---------------------------------------------------------------------------
+theme_config:
+  menu:
+    Home: /
+    Archives: /archives
+    About: /about-me
+    Glossary: /glossary
+    可视化理论: /visualised-theory/
+  rss: /atom.xml
