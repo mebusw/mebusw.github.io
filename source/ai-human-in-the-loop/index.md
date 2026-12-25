@@ -1,5 +1,5 @@
 ---
-title: AI 人在回路
+title: AI-FDE
 layout: page
 permalink: /ai-human-in-the-loop/
 description: 关于 AI 智能体、编程与交付的实践方法。AI 干活，人在回路里把关——这里收录这个主题下的教程与拆解。
@@ -11,7 +11,7 @@ description: 关于 AI 智能体、编程与交付的实践方法。AI 干活，
 <div class="hl-root hl-page">
 
 <div class="hl-hero hl-wrap">
-<h1 data-typewriter>AI 人在回路</h1>
+<h1 data-typewriter>AI-FDE</h1>
 <p>AI 干活，人在回路里把关。这里收录关于智能体、编程与交付的教程与拆解——每一篇都可以当教程读。</p>
 </div>
 
