@@ -40,7 +40,7 @@ description: 从没打开过终端？这篇带你在 20 分钟内装好命令行
 
 <div class="hl-slide hl-reveal">
 
-## 第一步 · 打开你的终端
+### 第一步 · 打开你的终端
 
 ![打开你的终端](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-terminal_open-your-terminal.jpg)
 
@@ -58,13 +58,13 @@ description: 从没打开过终端？这篇带你在 20 分钟内装好命令行
 
 <div class="hl-slide hl-reveal">
 
-## 你看到的是什么
+### 你看到的是什么
 
 ![你看到的是什么](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-terminal_what-youre-looking-at.jpg)
 
 五个部分，仅此而已。**四处张望、随手关掉窗口，都不会弄坏任何东西。**
 
-- **提示符（Prompt）** —— 表示"我准备好接收你的下一条命令了"。前面那串字符显示你是谁、在哪个目录，可以忽略。
+- **提示符（Prompt）** —— 表示“我准备好接收你的下一条命令了”。前面那串字符显示你是谁、在哪个目录，可以忽略。
 - **关掉窗口就结束了** —— 想退出，像关任何普通窗口一样关掉就行。
 
 </div>
@@ -115,15 +115,15 @@ hancrafted-workshop-starter/
 
 **01 · 下载**：把 `hancrafted-workshop-starter.zip` 下载下来。
 
-**02 · 解压**：解压到一个真实的文件夹里。Windows 上右键 → "全部解压缩"。
+**02 · 解压**：解压到一个真实的文件夹里。Windows 上右键 → “全部解压缩”。
 
-> **别用"下载"文件夹里的压缩包直接跑智能体**——必须先解压成文件夹，智能体才能在里面找到 `AGENTS.md` 和 `skills/`。
+> **别用“下载”文件夹里的压缩包直接跑智能体**——必须先解压成文件夹，智能体才能在里面找到 `AGENTS.md` 和 `skills/`。
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 第三步（续）· 在这个目录里启动智能体
+### 第三步（续）· 在这个目录里启动智能体
 
 ![在这个目录里启动智能体](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-folder_start-the-agent-inside-that-folder.jpg)
 
@@ -131,7 +131,7 @@ hancrafted-workshop-starter/
 
 Mac 上：在 Finder 里右键 `hancrafted-workshop-starter` → **服务（Services）→ 新建位于文件夹位置的终端窗口**。
 
-菜单里没有？打开一次就行：系统设置 → 键盘 → 键盘快捷键 → 服务，勾选"新建位于文件夹位置的终端窗口"。
+菜单里没有？打开一次就行：系统设置 → 键盘 → 键盘快捷键 → 服务，勾选“新建位于文件夹位置的终端窗口”。
 
 **兜底办法**：像第一步那样打开终端，输入：
 
@@ -151,7 +151,7 @@ claude
 
 <div class="hl-slide hl-reveal">
 
-## 第三步（续）· 登录
+### 第三步（续）· 登录
 
 ![登录](/media/ai-human-in-the-loop/setup-ai-agent-and-starter-folder/your-folder_log-in.jpg)
 
@@ -166,7 +166,7 @@ claude
 |---|---|
 | **1 · 你的 Claude 账号** | Claude Pro、Max、Ultra、Team 或 Enterprise——付费订阅用户选这个 |
 | 2 · Claude Console 账号 | 按 API 用量付费，需要有 API credits；不是普通订阅 |
-| 3 · 云平台 | Amazon Bedrock、Google Cloud、Microsoft Foundry 等（菜单里叫"第三方平台"）。**公司账号不要选这个** |
+| 3 · 云平台 | Amazon Bedrock、Google Cloud、Microsoft Foundry 等（菜单里叫“第三方平台”）。**公司账号不要选这个** |
 
 > **免费版 Claude 不包含 Claude Code**，你需要一个付费方案。
 >

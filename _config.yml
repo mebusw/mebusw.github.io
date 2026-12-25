@@ -125,5 +125,5 @@ theme_config:
     Archives: /archives
     About: /about-me
     Glossary: /glossary
-    AI 人在回路: /ai-human-in-the-loop/
+    AI-FDE: /ai-human-in-the-loop/
   rss: /atom.xml

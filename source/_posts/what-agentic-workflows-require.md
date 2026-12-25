@@ -50,15 +50,15 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 四种失败
+### 四种失败
 
 ![四种失败](/media/ai-human-in-the-loop/what-agentic-workflows-require/a-thought-experiment_the-thought-experiment.jpg)
 
 四位顾问**每个人都精确完成了任务书上要求的**，但没有一样凑得起来：
 
 - **彩弹 ×200** —— 但 10 位坐轮椅的同事没被算进去
-- **目标"一起"** —— 达成
-- **目标"安全到家"** —— 没达成
+- **目标“一起”** —— 达成
+- **目标“安全到家”** —— 没达成
 
 根子在于：**他们之间不互相说话，除非你让他们说。**
 
@@ -66,7 +66,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 换成智能体，同样的失败
+### 换成智能体，同样的失败
 
 ![换成智能体，同样的失败](/media/ai-human-in-the-loop/what-agentic-workflows-require/a-thought-experiment_now-with-agents.jpg)
 
@@ -78,9 +78,9 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 |---|---|
 | **训练语料是公开文本** | 你公司内部的那套话不在里面 |
 | **罕见的事实学得很差** | 200 人里有 10 位坐轮椅，这种组合它没见过 |
-| **所以上下文必须随任务一起给** | 不给，它就补一个"典型答案" |
+| **所以上下文必须随任务一起给** | 不给，它就补一个“典型答案” |
 
-> AI 把"做"的环节加速了，但它**没法凭空补出没人给过的上下文**。
+> AI 把“做”的环节加速了，但它**没法凭空补出没人给过的上下文**。
 
 </div>
 
@@ -100,7 +100,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 智能体工作流
+### 智能体工作流
 
 ![智能体工作流](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-an-agentic-workflow-is_what-an-agentic-workflow-is-slide.jpg)
 
@@ -135,11 +135,11 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 信任决定你能走多远
+### 信任决定你能走多远
 
 ![信任决定你能走多远](/media/ai-human-in-the-loop/what-agentic-workflows-require/how-far-you-step-out_reviewability-sets-the-distance.jpg)
 
-> **一个任务能走多远，取决于它挣来的信任是否覆盖它需要的信任。而"检查"就是挣信任的手段。**
+> **一个任务能走多远，取决于它挣来的信任是否覆盖它需要的信任。而“检查”就是挣信任的手段。**
 
 看两个例子：
 
@@ -170,7 +170,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 ### 从目标倒推
 
-**倒推**从目标出发，把它拆成"要达成目标，之前必须先成立什么"，一直拆到你今天站着的这一步。
+**倒推**从目标出发，把它拆成“要达成目标，之前必须先成立什么”，一直拆到你今天站着的这一步。
 
 - **把目标写成结果**。它告诉你什么时候算做完。
 - **标出你控制不了的部分**，绕开它规划。
@@ -182,7 +182,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 在接缝处定契约
+### 在接缝处定契约
 
 ![在接缝处定契约](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-each-person_contracts-at-the-seams.jpg)
 
@@ -199,7 +199,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 复核结果
+### 复核结果
 
 ![复核结果](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-each-person_reviewing-the-result.jpg)
 
@@ -226,7 +226,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 ![组织结构陷阱](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_the-org-chart-trap.jpg)
 
-> **康威定律**：人们设计出来的东西，会复制"谁跟谁说话"的结构。**而人们为自己画的工作流，本身就是一种设计。**
+> **康威定律**：人们设计出来的东西，会复制“谁跟谁说话”的结构。**而人们为自己画的工作流，本身就是一种设计。**
 
 一个典型的委员会会画出这样的工作流：
 
@@ -239,7 +239,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 16 订火车
 ```
 
-**16 步，但每一步都是"谁做什么"，不是"要达成什么"。**
+**16 步，但每一步都是“谁做什么”，不是“要达成什么”。**
 
 > 康威定律在实证研究里相当稳固（70% 的公司研究发现中出现）——**但把它套用到工作流上是我的推断，不是实测结论。**
 
@@ -247,7 +247,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 从目标重新设计
+### 从目标重新设计
 
 ![从目标重新设计](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_designed-ai-first.jpg)
 
@@ -258,7 +258,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 1. **从结果出发。** 角色说明谁能脱身；结果说明需要什么。
 2. **每个里程碑都有一份契约，内部留自由。**
-3. **砍掉接缝。** 把那些"产出不了任何可复核之物"的步骤合并掉。
+3. **砍掉接缝。** 把那些“产出不了任何可复核之物”的步骤合并掉。
 
 > **第一版设计很少是最好的版本：从目标重画一遍。**
 
@@ -266,7 +266,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 你要在团队里找什么
+### 你要在团队里找什么
 
 ![你要在团队里找什么](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_what-to-look-for-in-your-team.jpg)
 
@@ -278,7 +278,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 **在组织身上：**
 
-- **清晰的目标** —— 一个能衡量的结果，比如"每个人都安全到家"
+- **清晰的目标** —— 一个能衡量的结果，比如“每个人都安全到家”
 - **团队之间的契约** —— 每个接缝上都有：收到什么、交出什么、谁来检查
 - **每个任务的监督策略** —— 在环内 / 在环上 / 在环外
 - **围绕目标的工作流** —— 而不是围绕组织架构图
@@ -287,7 +287,7 @@ description: 智能体是什么、智能体工作流是什么、每个任务该�
 
 <div class="hl-slide hl-reveal">
 
-## 从一篇文章到一套测验题
+### 从一篇文章到一套测验题
 
 ![从一篇文章到一套测验题](/media/ai-human-in-the-loop/what-agentic-workflows-require/what-it-requires-of-the-organisation_from-article-to-quiz.jpg)
 

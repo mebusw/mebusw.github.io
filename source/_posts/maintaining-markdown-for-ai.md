@@ -40,7 +40,7 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 | **指令（Instructions）** | `AGENTS.md` | 每轮都在付 |
 | **记忆（Memory）** | 会话里的笔记 | 每轮都在付 |
 
-**渐进式披露（progressive disclosure）** 是这里的关键：文档可以告诉你"我在哪"，然后等真的被问到再加载细节。
+**渐进式披露（progressive disclosure）** 是这里的关键：文档可以告诉你“我在哪”，然后等真的被问到再加载细节。
 
 </div>
 
@@ -75,7 +75,7 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 <div class="hl-slide hl-reveal">
 
-## 机器能查什么
+### 机器能查什么
 
 ![机器能查什么](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-the-machine-verifies.jpg)
 
@@ -87,7 +87,7 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 <div class="hl-slide hl-reveal">
 
-## AI 能加速什么
+### AI 能加速什么
 
 ![AI 能加速什么](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-ai-accelerates.jpg)
 
@@ -107,7 +107,7 @@ description: AI 把写文档的成本打下去了，却把验证文档的成本�
 
 <div class="hl-slide hl-reveal">
 
-## 什么只能由人来判断
+### 什么只能由人来判断
 
 ![什么只能由人来判断](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/where-the-effort-goes_what-remains-human.jpg)
 
@@ -142,7 +142,7 @@ stale_after: 2026-09-21T00:00:00Z
 ---
 ```
 
-> 这是 Google Cloud Platform 发布的 **Open Knowledge Format v0.2** 开放规范，面向"由智能体维护的知识库"。
+> 这是 Google Cloud Platform 发布的 **Open Knowledge Format v0.2** 开放规范，面向“由智能体维护的知识库”。
 
 </div>
 
@@ -152,7 +152,7 @@ stale_after: 2026-09-21T00:00:00Z
 
 ![给 AI 掌舵](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai.jpg)
 
-**一份文档可以告诉你"该有多少人相信它"。**
+**一份文档可以告诉你“该有多少人相信它”。**
 
 不是完全的信任，而是**一个保得住的下限**，以及**一个可靠的信号——告诉你什么时候该有人上场**。
 
@@ -160,7 +160,7 @@ stale_after: 2026-09-21T00:00:00Z
 
 <div class="hl-slide hl-reveal">
 
-## 跑在一个 100% 确定性的内核上
+### 跑在一个 100% 确定性的内核上
 
 ![确定性内核](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_deterministic-core.jpg)
 
@@ -178,7 +178,7 @@ stale_after: 2026-09-21T00:00:00Z
 
 <div class="hl-slide hl-reveal">
 
-## 现场演示
+### 现场演示
 
 ![现场演示](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_live-demo.jpg)
 
@@ -187,13 +187,13 @@ stale_after: 2026-09-21T00:00:00Z
 | | |
 |---|---|
 | **被检查的文件** | `docs/handbook/onboarding.md` |
-| **向智能体提出的问题** | "新员工第一周的入职步骤是什么？" |
+| **向智能体提出的问题** | “新员工第一周的入职步骤是什么？” |
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 功能路线图
+### 功能路线图
 
 ![功能路线图](/media/ai-human-in-the-loop/maintaining-markdown-for-ai/steering-the-ai_feature-roadmap.jpg)
 
@@ -224,7 +224,7 @@ stale_after: 2026-09-21T00:00:00Z
 
 - **机器**守住格式和结构
 - **AI**加快交叉比对
-- **你**守住"这是不是真的"这一条线
+- **你**守住“这是不是真的”这一条线
 
 </div>
 

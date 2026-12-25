@@ -36,15 +36,15 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 <div class="hl-slide hl-reveal">
 
-## 思想实验：客户真正想要什么
+### 思想实验：客户真正想要什么
 
 ![客户真正想要什么](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_what-the-customer-really-wanted.jpg)
 
 客户说：
 
-> "我想要一个能挂在门口的铁架秋千。"
+> “我想要一个能挂在门口的铁架秋千。”
 
-**他要的不是秋千。** 他要的是"孩子能在院子里玩"，而且要**经得住**.
+**他要的不是秋千。** 他要的是“孩子能在院子里玩”，而且要**经得住**.
 
 > **AI 造不出正确的秋千，但它能以十倍的速度造出错误的秋千。**
 
@@ -52,7 +52,7 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 <div class="hl-slide hl-reveal">
 
-## 每个工位都上了 AI
+### 每个工位都上了 AI
 
 ![每个工位都上了 AI](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_what-happens-with-ai.jpg)
 
@@ -60,19 +60,19 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 销售 → 设计 → 构建 → 评审 → 交付
 ```
 
-**每个工位都跑得更快，文档在"要检查的地方"堆成了山。**
+**每个工位都跑得更快，文档在“要检查的地方”堆成了山。**
 
-> 2025 年的数据：高 AI 采用率的团队，**省下的创建时间被重新花在了检查上**。**"向评审环节转移"是实测到的；"原因在上游"只是推断。**
+> 2025 年的数据：高 AI 采用率的团队，**省下的创建时间被重新花在了检查上**。**“向评审环节转移”是实测到的；“原因在上游”只是推断。**
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 目标是整条线的速度
+### 目标是整条线的速度
 
 ![整条线能承受的速度](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/a-thought-experiment_speed-the-whole-line-can-carry.jpg)
 
-**目标是"一条更快但仍然平衡的线"，而不是"一个特别快的工位"。**
+**目标是“一条更快但仍然平衡的线”，而不是“一个特别快的工位”。**
 
 ```
 销售 20/天  设计 20/天  构建 20/天  评审 20/天  交付 20/天
@@ -88,11 +88,11 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 ![价值一直是翻译](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_value-was-always-translation.jpg)
 
-一个产品、一项服务、一场演讲——**每一个都在把"某个人想要的东西"翻译成"能解决真问题的东西"。**
+一个产品、一项服务、一场演讲——**每一个都在把“某个人想要的东西”翻译成“能解决真问题的东西”。**
 
 客户说的是：
 
-> "我想要上班不用一身汗。"
+> “我想要上班不用一身汗。”
 
 **这不是需求，是意图。** 翻译得越好，结果越准。
 
@@ -100,7 +100,7 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 <div class="hl-slide hl-reveal">
 
-## 定义与构建
+### 定义与构建
 
 ![定义与构建](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_defining-and-building.jpg)
 
@@ -111,13 +111,13 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 | **构建** | **直接加速** |
 | **定义** | **只能猜你脑子里的东西——除非它开口问** |
 
-> 这就是为什么"让 AI 帮你写需求"经常不管用：它猜的是**最常见的答案**，不是你脑子里的那个。
+> 这就是为什么“让 AI 帮你写需求”经常不管用：它猜的是**最常见的答案**，不是你脑子里的那个。
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 精确与准确，是两件事
+### 精确与准确，是两件事
 
 ![精确与准确](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/every-product-is-a-translation_precision-and-accuracy.jpg)
 
@@ -132,7 +132,7 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 不准确  ✗ 漂亮但错的  ✗ 全错
 ```
 
-**最危险的是"精确但不准确"**：做得很漂亮，方向完全错了——**而且看起来非常专业。**
+**最危险的是“精确但不准确”**：做得很漂亮，方向完全错了——**而且看起来非常专业。**
 
 </div>
 
@@ -152,17 +152,17 @@ description: AI 让每个工位都变快了，但整条线并没有变快。这�
 
 <div class="hl-slide hl-reveal">
 
-## 上下文工程，就是给智能体做需求工程
+### 上下文工程，就是给智能体做需求工程
 
 ![上下文工程就是需求工程](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_context-engineering-is-requirements-engineering-for-agents.jpg)
 
 Google 的定义：
 
-> **上下文工程是"为 AI 智能体提供关于你的代码库、架构、约定和意图的丰富、结构化信息"这门实践。**
+> **上下文工程是“为 AI 智能体提供关于你的代码库、架构、约定和意图的丰富、结构化信息”这门实践。**
 
 把它当作一条需求来读：
 
-> "一辆能骑到公司的城市自行车，周五之前要能骑。"
+> “一辆能骑到公司的城市自行车，周五之前要能骑。”
 
 **这是一条需求。** 少了它，后面的一切都是猜。
 
@@ -170,7 +170,7 @@ Google 的定义：
 
 <div class="hl-slide hl-reveal">
 
-## 静态上下文与动态上下文
+### 静态上下文与动态上下文
 
 ![静态与动态上下文](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_static-and-dynamic-context.jpg)
 
@@ -186,7 +186,7 @@ Google 的定义：
 
 <div class="hl-slide hl-reveal">
 
-## 工作台是你在管
+### 工作台是你在管
 
 ![工作台是你在管](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_you-run-the-bench.jpg)
 
@@ -202,7 +202,7 @@ Google 的定义：
 
 <div class="hl-slide hl-reveal">
 
-## 工作台上的四种脏
+### 工作台上的四种脏
 
 ![工作台上的四种脏](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_context-rot.jpg)
 
@@ -221,7 +221,7 @@ Google 的定义：
 
 <div class="hl-slide hl-reveal">
 
-## 保持台面干净
+### 保持台面干净
 
 ![保持台面干净](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/context-is-the-requirement_keeping-the-bench-clean.jpg)
 
@@ -259,13 +259,13 @@ AI：谁订这些档期，怎么订？
 
 <div class="hl-slide hl-reveal">
 
-## Grill-me：让 AI 盘问你
+### Grill-me：让 AI 盘问你
 
 ![Grill-me](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/creating-context-for-agents_grill-me.jpg)
 
 Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地答，最后一轮结束后它把规格写出来——一页纸的工单。**
 
-以"自行车车间的春季保养周"为例：
+以“自行车车间的春季保养周”为例：
 
 **第 1 轮 · 目标**
 
@@ -278,11 +278,11 @@ Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地
 
 <div class="hl-slide hl-reveal">
 
-## BRIEF
+### BRIEF
 
 ![BRIEF](/media/ai-human-in-the-loop/from-shared-understanding-to-shared-context/creating-context-for-agents_brief.jpg)
 
-前面那个"顾问"系列里的五个动作，今天这场实操展示了其中三个：
+前面那个“顾问”系列里的五个动作，今天这场实操展示了其中三个：
 
 | | |
 |---|---|
@@ -315,7 +315,7 @@ Matt Pocock 的 `grill-me` 技能：**AI 一轮一轮地问，你一轮一轮地
 <dt>AI 与评审转移</dt>
 <dd>2025 年高 AI 采用率团队的数据显示，省下的创建时间被重新花在了检查上；向评审转移是实测，原因在上游属于推断。</dd>
 <dt>上下文工程的定义</dt>
-<dd>引自 Google："为 AI 智能体提供关于你的代码库、架构、约定和意图的丰富、结构化信息"。</dd>
+<dd>引自 Google：“为 AI 智能体提供关于你的代码库、架构、约定和意图的丰富、结构化信息”。</dd>
 <dt>四种上下文腐坏</dt>
 <dd>卡住的事实、过期的事实、冲突的事实、堆积的事实——名字借自 Drew Breunig 和 IBM。</dd>
 <dt>精确 vs 准确</dt>

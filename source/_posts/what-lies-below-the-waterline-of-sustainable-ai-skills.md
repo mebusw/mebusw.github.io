@@ -53,19 +53,19 @@ CONTEXT.md        项目细节，技能运行时才读
 
 <div class="hl-slide hl-reveal">
 
-## 一个每天早上失忆的模型
+### 一个每天早上失忆的模型
 
 ![一个每天早上失忆的模型](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_an-ai-model-that-forgets-every-morning.jpg)
 
 除非你把它写下来，否则**每一次和 AI 的对话，都是从零开始**——包括你们团队该怎么干活这件事。
 
-控制室的墙上挂着四张卡片：每天早上，那张写着"我们的规矩"的卡片就被撕掉了。
+控制室的墙上挂着四张卡片：每天早上，那张写着“我们的规矩”的卡片就被撕掉了。
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 技能，把你的流程交给 AI
+### 技能，把你的流程交给 AI
 
 ![技能把流程交给 AI](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/a-thought-experiment_a-skill-hands-the-ai-your-procedure.jpg)
 
@@ -93,7 +93,7 @@ AI 读到的是：
 
 ![技能是什么](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_a-skill-is-a-written-procedure.jpg)
 
-> "技能是包含指令、脚本和资源的文件夹，Claude 可以在需要时加载它们。"——Anthropic，《Introducing Agent Skills》
+> “技能是包含指令、脚本和资源的文件夹，Claude 可以在需要时加载它们。”——Anthropic，《Introducing Agent Skills》
 
 实际长这样：
 
@@ -120,7 +120,7 @@ collect-sediment-sample/
 
 <div class="hl-slide hl-reveal">
 
-## 静态上下文与动态上下文
+### 静态上下文与动态上下文
 
 ![静态与动态上下文](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_skills-are-dynamic-context.jpg)
 
@@ -138,7 +138,7 @@ collect-sediment-sample/
 
 <div class="hl-slide hl-reveal">
 
-## 调用技能的两个方式
+### 调用技能的两个方式
 
 ![调用技能的两个方式](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-a-skill-is_two-ways-to-call-a-skill.jpg)
 
@@ -150,7 +150,7 @@ collect-sediment-sample/
 
 **或者 AI 从描述里自己挑出来：**
 
-> "取个沉积物样本吧。"
+> “取个沉积物样本吧。”
 
 AI 扫过技能索引，看到
 
@@ -175,7 +175,7 @@ collect-sediment-sample
 |---|---|
 | **第 1 次** | 你还在搞清楚需要什么——采多深？标签上写什么？ |
 | **第 2 次** | 你开始有章法了——但步骤还凑不齐 |
-| **第 3 次** | **你已经知道"做对"长什么样了** |
+| **第 3 次** | **你已经知道“做对”长什么样了** |
 
 这时候写下来的流程，才是**经过验证的流程**。
 
@@ -183,13 +183,13 @@ collect-sediment-sample
 
 <div class="hl-slide hl-reveal">
 
-## 但不是每次重复都配得上一个技能
+### 但不是每次重复都配得上一个技能
 
 ![不是每次重复都配得上一个技能](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_not-every-repeat-deserves-a-skill.jpg)
 
 **写得太早，等于把一个没人验证过的流程固化下来。**
 
-一个塞满 47 个技能但大部分"从未测试"的目录，是典型的失败现场：
+一个塞满 47 个技能但大部分“从未测试”的目录，是典型的失败现场：
 
 ```
 rinse-camera-dome          从未测试
@@ -206,13 +206,13 @@ collect-sediment-sample    ← 需要
 2. 它有**规则**吗？
 3. **出错有代价**吗？
 
-三个都是"否"？**那就留在对话里，别写文件。**
+三个都是“否”？**那就留在对话里，别写文件。**
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 从一次成功的执行里写出来
+### 从一次成功的执行里写出来
 
 ![从一次成功的执行里写出来](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/when-to-write-one_write-it-from-a-good-run.jpg)
 
@@ -249,7 +249,7 @@ run-camera-survey       Film a strip of seabed
 
 <div class="hl-slide hl-reveal">
 
-## 写那个"时刻"，不是写"内容"
+### 写那个“时刻”，不是写“内容”
 
 ![命名那个时刻，而不是内容](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_name-the-moment-not-the-content.jpg)
 
@@ -257,19 +257,19 @@ run-camera-survey       Film a strip of seabed
 
 那天你在船上说的是：
 
-> "在我们往下走之前，先在这儿挖一把泥。"
+> “在我们往下走之前，先在这儿挖一把泥。”
 
 所以描述就该写成：
 
-> "Take a sediment core. **Use when we reach a new site and need a sample from the seabed.**"
+> “Take a sediment core. **Use when we reach a new site and need a sample from the seabed**.”
 
-注意后半句——**"到了新采样点、需要取海床样的时候"**。这才是触发的时刻。
+注意后半句——**“到了新采样点、需要取海床样的时候”**。这才是触发的时刻。
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 技能越多，选择越难
+### 技能越多，选择越难
 
 ![技能越多，选择越难](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/the-label_more-skills-harder-choice.jpg)
 
@@ -295,13 +295,13 @@ collect-sediment-sample-copy  （副本）
 
 **一个技能，一份工作。**
 
-一个技能同时干两件事，就等于两件事都做不好——因为它没法判断"这次该走哪条路"。
+一个技能同时干两件事，就等于两件事都做不好——因为它没法判断“这次该走哪条路”。
 
 </div>
 
 <div class="hl-slide hl-reveal">
 
-## 什么去哪里：这是信息架构
+### 什么去哪里：这是信息架构
 
 ![什么去哪里](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-goes-inside_what-goes-where-is-information-architecture.jpg)
 
@@ -309,10 +309,10 @@ collect-sediment-sample-copy  （副本）
 
 | 信息 | 该放在 |
 |---|---|
-| "抓取沉积物样本"这个流程 | **技能**（跨项目通用） |
-| "7 号站点的具体水深" | **项目上下文**（每次都在变） |
-| "物种名录" | **技能的 references/**（稳定，但要按需读） |
-| "标签长什么样" | **技能的 assets/**（模板） |
+| “抓取沉积物样本”这个流程 | **技能**（跨项目通用） |
+| “7 号站点的具体水深” | **项目上下文**（每次都在变） |
+| “物种名录” | **技能的 references**/（稳定，但要按需读） |
+| “标签长什么样” | **技能的 assets**/（模板） |
 
 **把每次都变的东西放进技能，等于给技能设了个到期日。**
 
@@ -320,7 +320,7 @@ collect-sediment-sample-copy  （副本）
 
 <div class="hl-slide hl-reveal">
 
-## 什么该留在旁边
+### 什么该留在旁边
 
 ![什么该留在旁边](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_beside-the-skill.jpg)
 
@@ -332,7 +332,7 @@ collect-sediment-sample-copy  （副本）
 
 <div class="hl-slide hl-reveal">
 
-## 谁用、用在哪，决定它要多仔细
+### 谁用、用在哪，决定它要多仔细
 
 ![谁用、用在哪](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_who-uses-it-and-where.jpg)
 
@@ -345,7 +345,7 @@ collect-sediment-sample-copy  （副本）
 
 <div class="hl-slide hl-reveal">
 
-## grill-with-docs：把上下文留在技能旁边
+### grill-with-docs：把上下文留在技能旁边
 
 ![grill-with-docs 把上下文留在技能边](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/what-stays-beside_how-grill-me-and-grill-with-docs-work.jpg)
 
@@ -365,10 +365,10 @@ collect-sediment-sample-copy  （副本）
 
 - `Site`：海床上一个采样点
 - `Dive plan`：今天的站点和深度
-- `Core`：整体切下来的沉积物样本（避免用 "plug"）
+- `Core`：整体切下来的沉积物样本（避免用 “plug”）
 - ADR：`0001-depth-from-dive-plan.md`、`0002-label-cores-by-site.md`
 
-> **访谈的方式不变，每次确定的结论写在旁边**，下一次运行时读它。这就是"上下文留在技能外"的完整含义。
+> **访谈的方式不变，每次确定的结论写在旁边**，下一次运行时读它。这就是“上下文留在技能外”的完整含义。
 
 </div>
 
@@ -401,7 +401,7 @@ review_date: 2027-03-01
 
 <div class="hl-slide hl-reveal">
 
-## 谁来管共享技能库
+### 谁来管共享技能库
 
 ![谁来管共享技能库](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_who-owns-the-shared-skill-library.jpg)
 
@@ -413,7 +413,7 @@ review_date: 2027-03-01
 
 <div class="hl-slide hl-reveal">
 
-## 这个技能真的让事情变好了吗
+### 这个技能真的让事情变好了吗
 
 ![这个技能真的让事情变好了吗](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/sharing-it_does-the-skill-make-things-better.jpg)
 
@@ -461,11 +461,11 @@ review_date: 2027-03-01
 
 <div class="hl-slide hl-reveal">
 
-## 模型变了，技能没变
+### 模型变了，技能没变
 
 ![模型变了，技能没变](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-model-changes-the-skill-doesn-t.jpg)
 
-**一次模型更新，改变的是"谁在读你的技能"。**
+**一次模型更新，改变的是“谁在读你的技能”。**
 
 昨天好用的技能，今天可能表现不一样——因为读者变了，读者读法也变了。
 
@@ -475,7 +475,7 @@ review_date: 2027-03-01
 
 <div class="hl-slide hl-reveal">
 
-## 退役技能
+### 退役技能
 
 ![退役技能](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_retire-skills.jpg)
 
@@ -502,7 +502,7 @@ label-cores-alt            未使用
 
 <div class="hl-slide hl-reveal">
 
-## 整座冰山
+### 整座冰山
 
 ![整座冰山](/media/ai-human-in-the-loop/what-lies-below-the-waterline-of-sustainable-ai-skills/keeping-it-alive_the-whole-iceberg.jpg)
 
@@ -534,7 +534,7 @@ Abyss          让技能保持正确才是工作本身
 <dd>概览（名称与描述）始终加载；详情（SKILL.md）在命中时加载；附件（references / scripts / assets）只在真的需要时加载。</dd>
 <dt>静态与动态</dt>
 <dd>始终加载的是静态上下文；技能按需加载，因此属于动态上下文；连接器则伸进其它系统。</dd>
-<dt>为什么要写"为什么"</dt>
+<dt>为什么要写“为什么”</dt>
 <dd>只写步骤的技能在模型变化后容易失效；写清每一步的理由，模型才能在新情况下自己调整。</dd>
 <dt>grill-with-docs</dt>
 <dd>基于 Matt Pocock 的 grill-with-docs 技能：访谈方式每次不变，而每次确定的结论（站点、潜水计划、术语、ADR）写在技能旁边供下次读取。</dd>
